@@ -1,0 +1,34 @@
+New Loadshape.com_kw_8481_pu npts= 35040 interval=0.25 mult = (file=../../../../../profiles/com_kw_8481_pu.csv) qmult = (file=../../../../../profiles/com_kvar_8481_pu.csv)
+
+New Loadshape.com_kw_22725_pu npts= 35040 interval=0.25 mult = (file=../../../../../profiles/com_kw_22725_pu.csv) qmult = (file=../../../../../profiles/com_kvar_22725_pu.csv)
+
+New Loadshape.com_kw_17535_pu npts= 35040 interval=0.25 mult = (file=../../../../../profiles/com_kw_17535_pu.csv) qmult = (file=../../../../../profiles/com_kvar_17535_pu.csv)
+
+New Loadshape.com_kw_16510_pu npts= 35040 interval=0.25 mult = (file=../../../../../profiles/com_kw_16510_pu.csv) qmult = (file=../../../../../profiles/com_kvar_16510_pu.csv)
+
+New Loadshape.com_kw_17058_pu npts= 35040 interval=0.25 mult = (file=../../../../../profiles/com_kw_17058_pu.csv) qmult = (file=../../../../../profiles/com_kvar_17058_pu.csv)
+
+New Loadshape.com_kw_20958_pu npts= 35040 interval=0.25 mult = (file=../../../../../profiles/com_kw_20958_pu.csv) qmult = (file=../../../../../profiles/com_kvar_20958_pu.csv)
+
+New Loadshape.com_kw_29691_pu npts= 35040 interval=0.25 mult = (file=../../../../../profiles/com_kw_29691_pu.csv) qmult = (file=../../../../../profiles/com_kvar_29691_pu.csv)
+
+New Loadshape.com_kw_29412_pu npts= 35040 interval=0.25 mult = (file=../../../../../profiles/com_kw_29412_pu.csv) qmult = (file=../../../../../profiles/com_kvar_29412_pu.csv)
+
+New Loadshape.com_kw_19555_pu npts= 35040 interval=0.25 mult = (file=../../../../../profiles/com_kw_19555_pu.csv) qmult = (file=../../../../../profiles/com_kvar_19555_pu.csv)
+
+New Loadshape.com_kw_17383_pu npts= 35040 interval=0.25 mult = (file=../../../../../profiles/com_kw_17383_pu.csv) qmult = (file=../../../../../profiles/com_kvar_17383_pu.csv)
+
+New Loadshape.com_kw_8560_pu npts= 35040 interval=0.25 mult = (file=../../../../../profiles/com_kw_8560_pu.csv) qmult = (file=../../../../../profiles/com_kvar_8560_pu.csv)
+
+New Loadshape.com_kw_20857_pu npts= 35040 interval=0.25 mult = (file=../../../../../profiles/com_kw_20857_pu.csv) qmult = (file=../../../../../profiles/com_kvar_20857_pu.csv)
+
+New Loadshape.com_kw_1921_pu npts= 35040 interval=0.25 mult = (file=../../../../../profiles/com_kw_1921_pu.csv) qmult = (file=../../../../../profiles/com_kvar_1921_pu.csv)
+
+New Loadshape.com_kw_39244_pu npts= 35040 interval=0.25 mult = (file=../../../../../profiles/com_kw_39244_pu.csv) qmult = (file=../../../../../profiles/com_kvar_39244_pu.csv)
+
+New Loadshape.com_kw_1224_pu npts= 35040 interval=0.25 mult = (file=../../../../../profiles/com_kw_1224_pu.csv) qmult = (file=../../../../../profiles/com_kvar_1224_pu.csv)
+
+New Loadshape.com_kw_29043_pu npts= 35040 interval=0.25 mult = (file=../../../../../profiles/com_kw_29043_pu.csv) qmult = (file=../../../../../profiles/com_kvar_29043_pu.csv)
+
+New Loadshape.com_kw_41373_pu npts= 35040 interval=0.25 mult = (file=../../../../../profiles/com_kw_41373_pu.csv) qmult = (file=../../../../../profiles/com_kvar_41373_pu.csv)
+

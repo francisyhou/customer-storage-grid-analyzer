@@ -1,0 +1,31 @@
+\section{Verification}\label{sec:verify}
+\subsection{Check Against Reference Values}
+For the built-in case, \ui{Run the check} on the Case page reruns the reference cases of the built-in case with the code of the program and compares 23 numbers with their stored reference values (Figure~\ref{fig:verify}). It takes about four minutes. Version 1.1.2 matches all 23.
+\begin{longtable}{@{}p{0.36\textwidth}p{0.36\textwidth}p{0.20\textwidth}@{}}
+\toprule
+Case & Quantity & Reference \\
+\midrule
+\endhead
+Restoration, hs1 lost, 2017-12-20 13:00, 10\% of homes & restored MW, no units and support & 3.937, 6.26 \\
+ & customers restored, no units and support & 1,378, 2,281 \\
+ & critical load restored with support & 53.7\% \\
+ & share of added customers without a unit & 0.93 \\
+Mission-type case, hs0 and hs1 lost, transformer-phase envelope & restored MW, no units and support & 4.071, 6.612 \\
+ & critical load restored, no units and support & 35.1\%, 60.5\% \\
+Bottleneck, feeder 813 conductor, 2017-09-01 & highest loading: no units, market block, program with export & 106.0\%, 105.7\%, 98.9\% \\
+ & unit discharge, program with export & 1.419 MWh \\
+Home backup, Mission-type homes, 63.45~h & powered at 13~h, 24~h, 63.45~h with SOC 0.95 & 0.945, 0.884, 0.644 \\
+ & same with the dispatch SOC spread & 0.931, 0.865, 0.561 \\
+Revenue, RA 10.11, Phase 2 cost & net cash flow, home with AS; company base case & 1,228, 4,773.3 USD/yr \\
+ & break-even RA price, home storage-type & 17.72 USD/kW-mo \\
+\bottomrule
+\end{longtable}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{19_verify.png}
+\caption{Result of the check in version 1.1.2.}\label{fig:verify}
+\end{figure}
+
+\subsection{Tests of the Installers}
+Every release is built for macOS and Windows on clean machines. The test starts each packaged program, prepares the built-in case and runs a home-backup case and a restoration case through the same interface the window uses. Both must give the reference values (powered at 24~h 0.884, restored 6.26~MW and 2,281 customers) before the installer is published.
+\clearpage

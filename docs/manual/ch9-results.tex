@@ -1,0 +1,52 @@
+\section{Saved Results, Comparison, Sweep and Export}\label{sec:results}
+\subsection{Saved Results}
+Every finished run is saved with its inputs and its full result (Figure~\ref{fig:saved}). \ui{Open} shows the run in full, as on its analysis page. \ui{Rename} and \ui{Delete} manage the list. The key numbers of each run appear in the list.
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{17_saved_results.png}
+\caption{Saved results after the worked examples.}\label{fig:saved}
+\end{figure}
+
+\subsection{Comparison}
+Tick two or more runs of the same kind and click \ui{Compare ticked runs}. The program lists the key numbers side by side, overlays the main curve of each run and lists the inputs that differ (Figure~\ref{fig:compare}).
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{18_compare.png}
+\caption{Comparison of restoration runs.}\label{fig:compare}
+\end{figure}
+
+\subsection{Parameter Sweep}
+Each analysis form has a \ui{Parameter sweep} section. Choose a parameter and enter values separated by commas. Each value is one full run with all other inputs unchanged. The runs execute one after another and are saved as usual. A table and a chart give the key numbers against the parameter while the sweep runs (Figure~\ref{fig:sweep}).
+\begin{center}
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+Analysis & Parameters offered for a sweep \\
+\midrule
+Restoration & fleet share, state of charge, window, share offline, load multiplier, envelope factor, unit energy, backup reserve \\
+Bottleneck relief & fleet share, rating, unit energy \\
+Home backup & outage duration, discharge floor, state of charge, unit energy \\
+\bottomrule
+\end{tabularx}
+\end{center}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{16_sweep.png}
+\caption{Sweep of the fleet share for Example~6.}\label{fig:sweep}
+\end{figure}
+
+\subsection{Export}
+\ui{Export CSV and JSON} writes the run to \texttt{Downloads/CustomerStorageGridAnalyzer/<run name>}. The folder holds \texttt{result.json} with the complete result and one CSV file per table.
+\begin{center}
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+Analysis & CSV files \\
+\midrule
+Restoration & \texttt{summary}, \texttt{series\_<mode>} (area demand, restored load, unit discharge per step), \texttt{ties\_<mode>}, \texttt{closed\_switches\_<mode>}, \texttt{parameters} \\
+Bottleneck relief & \texttt{summary}, \texttt{loading\_pct}, \texttt{amps}, \texttt{parameters} \\
+Home backup & \texttt{cases}, \texttt{powered\_share}, \texttt{parameters} \\
+Revenue and payback & \texttt{scenarios}, \texttt{payback\_vs\_ra\_price}, \texttt{parameters} \\
+\bottomrule
+\end{tabularx}
+\end{center}
+The camera icon of every chart saves it as a PNG file at twice the screen resolution.
+\clearpage

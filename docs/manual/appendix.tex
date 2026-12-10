@@ -1,0 +1,37 @@
+\section*{Appendix A: Notation}
+\addcontentsline{toc}{section}{Appendix A: Notation}
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+Symbol & Meaning \\
+\midrule
+$k$, $\Delta t$ & 15-minute step, $\Delta t=0.25$~h \\
+$E$, $p_{\rm inv}$, $\eta$ & unit energy (kWh), inverter rating (kW), one-way efficiency \\
+$s_{\max}$, $s_{\rm bk}$, $s_{\rm floor}$ & upper state of charge, backup reserve, discharge floor in backup mode \\
+$p_{4h}$, $p_{ch}$ & sustained discharge power for $h$ hours, recharge power (kW) \\
+$m_x$, $S_x$ & hosting limit and rating of service transformer $x$ \\
+$\phi$ & fleet share of residential homes \\
+$\mathcal S$, $\mathcal E$, $\mathcal A$, $\mathcal R$ & sections, switch edges, outage area, energized sections of a plan \\
+$v_{\min}$, $v_{\max}$ & voltage limits of the plan check (pu) \\
+$p_s$, $s_0$, $T_w$ & support power per unit, state of charge at the start, window length \\
+$\alpha$ & envelope factor \\
+$\bar I$, $\mu$ & element rating (A), margin \\
+$c_{ik}$, $d_{ik}$, $e_{ik}$, $\ell_{ik}$ & charge, discharge, energy, own load of unit $i$ at step $k$ \\
+$q(\tau)$, $D$ & event restoration curve, outage duration of an affected customer \\
+$Q$, $\pi$, $G$, CF & qualifying capacity, RA price, gross market revenue, net cash flow \\
+\bottomrule
+\end{tabularx}
+
+\section*{Appendix B: Files}
+\addcontentsline{toc}{section}{Appendix B: Files}
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+Path & Content \\
+\midrule
+\texttt{cases/sfo\_p1u\_2017/} & built-in case: \texttt{case.json}, \texttt{opendss/}, \texttt{topology.json}, profiles in parts, fleets, SOC spread, finance inputs \\
+\texttt{dpa/} & computation: case, unit, hosting, fleet, OpenDSS engine, restoration, relief, home backup, finance, import, verification, local server \\
+\texttt{ui/} & interface \\
+\texttt{<data folder>/work/<case>/} & prepared copy of a case \\
+\texttt{<data folder>/cases/} & imported cases \\
+\texttt{<data folder>/runs/} & saved runs (\texttt{<id>.json}, \texttt{<id>.meta.json}) \\
+\bottomrule
+\end{tabularx}

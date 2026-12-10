@@ -1,0 +1,41 @@
+\section{Installation}\label{sec:install}
+\subsection{Installers}
+The installers are built automatically for every release and are attached to the release page of the repository \texttt{francisyhou/customer-storage-grid-analyzer}.
+\begin{center}
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+System & File and steps \\
+\midrule
+macOS, Apple silicon & \texttt{CustomerStorageGridAnalyzer-1.1.2-mac-arm64.dmg}. Open it and drag \ui{Customer Storage Grid Analyzer} to \ui{Applications}. The app is not signed with an Apple developer certificate. The first time, right-click the app, choose \ui{Open}, then \ui{Open} again. If macOS still refuses, open \ui{System Settings > Privacy \& Security} and click \ui{Open Anyway}. \\
+Windows, 64-bit & \texttt{CustomerStorageGridAnalyzer-1.1.2-windows-x64.zip}. Unzip it to a folder such as \texttt{C:\textbackslash CustomerStorageGridAnalyzer} and run \texttt{CustomerStorageGridAnalyzer.exe}. If SmartScreen appears, click \ui{More info}, then \ui{Run anyway}. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection{First Start}
+The first time a case is opened, the program prepares it. Preparation copies the OpenDSS model and writes the load profiles in binary form, one file per load shape for OpenDSS and one matrix for the analyses. This takes about one minute and needs about 1.1~GB for the built-in case. The status bar shows the progress.
+
+\subsection{Data Folder}
+Prepared cases, imported cases and saved runs are kept in the data folder. Deleting it removes all saved runs and imported cases. The built-in case is prepared again at the next start.
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+System & Data folder \\
+\midrule
+macOS & \texttt{\textasciitilde/Library/Application Support/CustomerStorageGridAnalyzer} \\
+Windows & \texttt{\%LOCALAPPDATA\%\textbackslash CustomerStorageGridAnalyzer} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Running from the Source Code}
+With Python 3.13:
+\begin{lstlisting}
+git clone https://github.com/francisyhou/customer-storage-grid-analyzer
+cd customer-storage-grid-analyzer
+pip install -r requirements.txt
+python app/main.py              # desktop window
+python app/main.py --browser    # default web browser instead
+\end{lstlisting}
+The analysis always runs on the local computer. The interface is served only to the address 127.0.0.1. Each analysis runs in its own worker process, so a run that is cancelled or fails leaves the program in its normal state.
+\clearpage

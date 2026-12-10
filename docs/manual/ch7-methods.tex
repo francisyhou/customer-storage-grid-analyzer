@@ -1,0 +1,104 @@
+\section{Methods}\label{sec:methods}
+This chapter states the models and algorithms in general notation. Each section names the physical processes of Section~\ref{sec:overview} that it models. Numbers of the built-in case appear only in the remarks marked \emph{Instance}.
+
+\subsection{Time Axis and Power Flow}
+The profiles hold one value per 15-minute step, $k=0,\dots,K-1$, over one year ($K=35{,}040$). Step $k$ starts $k/4$ hours after midnight of 1 January in standard time. Clock times in the interface are local times, with daylight saving time where the case defines it. At every checked step the program sets every load and every unit to its value at $k$ and solves the unbalanced three-phase power flow of the whole network in OpenDSS. Each unit enters the model as a constant-power load at its customer's bus: positive when it charges, negative when it discharges. If a step does not converge, it is solved again with regulator and capacitor controls frozen.
+
+\textit{Instance.} SMART-DS SFO P1U, 2017, with daylight saving time from 12 March to 5 November.
+
+\subsection{Storage Unit}\label{sec:m-unit}
+A unit has energy $E$, inverter rating $p_{\rm inv}$, one-way efficiency $\eta$, upper state of charge $s_{\max}$ and backup reserve $s_{\rm bk}$. Grid service uses the energy between $s_{\rm bk}$ and $s_{\max}$. The power that the unit holds for a qualified block of $h$ hours, and the power that recharges it in $h_c$ hours, are
+\begin{equation}
+p_{4h}=\min\Big(p_{\rm inv},\ \frac{E\,(s_{\max}-s_{\rm bk})\,\eta}{h}\Big),\qquad
+p_{ch}=\min\Big(p_{\rm inv},\ \frac{E\,(s_{\max}-s_{\rm bk})}{\eta\,h_c}\Big).
+\end{equation}
+$p_{4h}$ is the power a capacity market counts. $p_{ch}$ is the slowest recharge that still refills the unit within $h_c$ hours.
+
+\textit{Instance.} Default unit: $E=79.8$~kWh, $p_{\rm inv}=24$~kW, $\eta=0.96$, $s_{\max}=0.95$, $s_{\rm bk}=0.20$, $h=4$~h, $h_c=6$~h. Then $p_{4h}=14.364$~kW and $p_{ch}=10.391$~kW.
+
+\subsection{Hosting Limit and Fleet}\label{sec:m-host}
+\textbf{Physics (P4).} Units behind one service transformer add their charge or discharge to the load of that transformer. Its kVA rating therefore limits how many units it can host.
+
+\textbf{Definition.} Let $P_x(k)$ and $Q_x(k)$ be the active and reactive load behind service transformer $x$, and $S_x$ its rating. The charge limit is the largest $m$ with $\sqrt{(P_x(k)+m\,p_{ch})^2+Q_x(k)^2}\le S_x$ for every step $k$ between 08:00 and 14:00. The discharge limit is the largest $m$ with $\sqrt{(P_x(k)-m\,p_{4h})^2+Q_x(k)^2}\le S_x$ for every step between 14:00 and 19:00. The hosting limit $m_x$ is the smaller of the two and of the number of residential homes behind $x$. If $m_x$ is below that number, $m_x$ homes are drawn at random with a seed fixed by the name of $x$.
+
+\textbf{Fleet.} A fleet of share $\phi$ on feeder $f$ takes $\mathrm{round}(\phi\,R_f)$ units, where $R_f$ is the number of residential homes of $f$, at random from the homes of $f$ that can host a unit (seed 20261103 by default). A fleet of share $\phi$ on the network is the union of the feeder fleets.
+
+\textit{Instance.} 1,952 of 7,338 homes can host the default unit. A share of 10\% gives 733 units.
+
+\subsection{Restoration Through Ties}\label{sec:m-rest}
+\textbf{Physics (P1 to P5).} The outage opens the elements that connect the lost substation to its feeders. The dead area is picked up section by section through ties. The receiving network carries its own load, the picked-up load and the net injection of the units.
+
+\textbf{Sections.} Buses joined by closed non-switch lines and by enabled transformers form one section. Switch lines are the edges between sections. Let $\mathcal S$ be the set of sections and $\mathcal E$ the set of switch edges.
+
+\textbf{Outage area.} A bus is energized if a path of enabled elements connects it to the source and its voltage exceeds 0.3~pu. A section is \emph{dead} if it holds a bus that was energized before the outage and is not after it. A section is \emph{idle} if it holds no bus energized before or after (the middle of a two-switch tie, for example). The outage area $\mathcal A$ holds the dead sections and the idle sections that a chain of idle sections links to a dead section through switches.
+
+\textbf{Ties.} An external tie is a switch, or a pair of switches through one idle section, from a dead section to a section that is energized after the outage. The receiving feeder of a tie is the feeder of that live section.
+
+\textbf{Plan check.} A plan is a set of closed switches with the set of energized sections $\mathcal R\subseteq\mathcal A$. The plan passes when, at every checked step $k$ of the window $[k_0,k_0+W)$:
+\begin{enumerate}[leftmargin=1.8em]
+\item the power flow converges;
+\item every node of a live section or of $\mathcal R$ has voltage within $[v_{\min},v_{\max}]$;
+\item no element has a loading above 100\% that also exceeds its pre-outage loading at step $k$ by more than one percentage point.
+\end{enumerate}
+Condition~3 does not count overloads that exist before the outage, because restoration does not cause them.
+
+\textbf{Growth.} Each tie $j$ holds a region $\mathcal R_j$, empty at the start. In each round, and for each tie in turn, the program lists the frontier sections of $\mathcal R_j$ in breadth-first order through switch edges, leaving out sections held by other ties (and, in the first round, sections nearer to another tie). A binary search on the number $n$ of frontier sections finds the largest $n$ for which the union of all regions passes the plan check. Up to four rounds run, until no region grows. The result is a feasible plan. It is not proved to be the largest one.
+
+\textbf{Units during the outage.} Mode \emph{no units}: every unit is idle. Mode \emph{own load only}: each unit covers its own load from 16:00 to 21:00 local time. Mode \emph{coordinated support}: every unit on a receiving feeder, or on a section of $\mathcal R$, discharges
+\begin{equation}
+p_s=\min\Big(p_{4h},\ \frac{E\,(s_0-s_{\rm bk})\,\eta}{T_w}\Big),
+\end{equation}
+where $s_0$ is the state of charge at the start and $T_w$ the window length, limited to its own load plus its export cap $e_i$. Units on dead sections outside $\mathcal R$ inject nothing into the grid.
+
+\textbf{Dispatch rules.} A single support power for every unit is a simple rule, not an optimal one. With many units it can overload a lateral by reverse flow or raise customer voltages above $v_{\max}$ (P4), and then the plan check fails at the first section. The program therefore runs the growth with three rules and keeps the one that restores the most load: (i) full support, every unit at $p_s$ within its export cap; (ii) support within local load, the envelope below with $\alpha=0.95$ at every service transformer and phase; (iii) units idle, which is the growth without units. Rule (iii) guarantees that coordinated support never restores less than idle units. The result names the rule used and lists the load each rule restored. The setting \emph{full support only} runs rule (i) alone, as in the reference cases.
+
+\textbf{Export screening (P4).} Before the growth, every unit discharges $p_s$ and the power flow is solved over the window. If a secondary line or a service transformer overloads, or a customer node behind a service transformer exceeds $v_{\max}$, the export cap of every unit behind that transformer is halved. This repeats until no violation remains. The setting \emph{own and neighbour voltages} checks all customers behind the transformer, first in normal operation, then with the outage applied. The setting \emph{own bus only} checks only the bus of each unit, in normal operation.
+
+\textbf{Discharge envelope.} Optional. For every service transformer and phase $(x,\varphi)$ with $n_{x\varphi}$ online units and load $P_{x\varphi}(k)$, each unit discharges at most $\alpha\,P_{x\varphi}(k)/n_{x\varphi}$. The total discharge then never exceeds $\alpha$ times the load, so no power flows back through the transformer. The section envelope applies the same rule to each switch section.
+
+\textbf{Home backup inside the outage.} A home with a unit on a dead section outside $\mathcal R$ is served while its cumulative load stays below $E\,(s_0-s_{\rm floor})\,\eta$.
+
+\subsubsection{Outputs}\label{sec:m-rest-out}
+Let $\mathcal C$ be the customers on the feeders of the outage area, $d_i(k)$ the load of customer $i$, and $\mathcal C_R$ the customers on sections of $\mathcal R$.
+\begin{itemize}[leftmargin=1.5em]
+\item Restored load: $\frac{1}{W}\sum_k\sum_{i\in\mathcal C_R}d_i(k)$, the mean over the window.
+\item Energy not served: $\Delta t\sum_k\sum_{i\in\mathcal C\setminus\mathcal C_R}d_i(k)$.
+\item Critical load restored: the same share for a random set of customers of $\mathcal C$ (share 10\%, seed 10), used as a proxy until real critical customers are given.
+\item Share of added customers without a unit: of the customers in $\mathcal C_R$ with coordinated support but not without units, the share that host no unit.
+\end{itemize}
+
+\subsection{Bottleneck Relief}\label{sec:m-relief}
+\textbf{Physics (P2 to P4).} The current of an element upstream of the units falls when they discharge and rises when they charge.
+
+\textbf{Per-phase limit.} From the power flow without units, the phase voltage of the element is $V_\varphi(k)=|S_\varphi(k)|/I_\varphi(k)$. The current limit $I_\varphi\le\mu\,\bar I$, with margin $\mu$ and rating $\bar I$, becomes the power limit
+\begin{equation}
+P_\varphi(k)\le P^{\rm cap}_\varphi(k)=\sqrt{\big(\mu\,\bar I\,V_\varphi(k)\big)^2-Q_\varphi(k)^2}.
+\end{equation}
+
+\textbf{Linear program.} For unit $i$ at step $k$, with charge $c_{ik}$, discharge $d_{ik}$, energy $e_{ik}$ and own load $\ell_{ik}$:
+\begin{align}
+e_{ik}&=e_{i,k-1}+\eta\,c_{ik}\Delta t-d_{ik}\Delta t/\eta, & s_{\rm bk}E&\le e_{ik}\le s_{\max}E, & e_{i,-1}&=s_{\max}E,\\
+0&\le c_{ik}\le p_{ch}, & 0&\le d_{ik}\le\bar d_{ik},\\
+P^0_\varphi(k)&+\textstyle\sum_{i\in\mathcal M_\varphi}w_{i\varphi}\,(c_{ik}-d_{ik})\le P^{\rm cap}_\varphi(k)+\sigma_{\varphi k}, & \sigma_{\varphi k}&\ge0,
+\end{align}
+with $\bar d_{ik}=\min(p_{\rm inv},\ell_{ik})$ without export and $\bar d_{ik}=\min(p_{\rm inv},\ell_{ik}+p_{4h})$ with export. $\mathcal M_\varphi$ is the set of units on phase $\varphi$, and $w_{i\varphi}$ splits a unit on a three-phase service evenly. The objective minimizes $10^3\sum\sigma_{\varphi k}\Delta t$, the overload left, plus $10^{-6}$ times the battery throughput. The program spans the chosen day and the two days on each side. The result on the chosen day is then checked by the power flow.
+
+\subsection{Home Backup}\label{sec:m-ride}
+\textbf{Physics (P5).} Home $i$ with usable energy $u_i=E\,(s_i-s_{\rm floor})\,\eta$ stays powered up to
+\begin{equation}
+h_i=\min\Big\{t:\ \textstyle\sum_{k<4t}\lambda\,d_i(k)\,\Delta t>u_i\Big\},
+\end{equation}
+where $\lambda$ is the share of load kept, or for the whole outage $H$ if no such $t$ exists.
+
+\textbf{Outage hours avoided.} Let $q(\tau)$ be the share of affected customers still out at time $\tau$. The outage duration $D$ of an affected customer has the distribution $\Pr(D\le\tau)=1-q(\tau)$. A home powered for $h_i$ hours avoids $\min(D,h_i)$ hours. The share avoided is $\frac{1}{N}\sum_i\mathrm E[\min(D,h_i)]/\mathrm E[D]$.
+
+\subsection{Revenue and Payback}\label{sec:m-fin}
+For one unit and one year, with qualifying capacity $Q$ (kW), RA price $\pi$ (USD/kW-month), ancillary-service revenue $R_{AS}$, ELRP price $\pi_E$ (USD/kWh) and event hours $H_E$:
+\begin{align}
+G&=12\,Q\,\pi+R_{AS}+\pi_E\,H_E\,Q,\\
+\mathrm{CF}&=G\,(1-f_{SC}-f_{\rm res})+R_{\rm arb}+R_{\rm bill}-\gamma\,C-P_{\rm host},
+\end{align}
+where $f_{SC}$ and $f_{\rm res}$ are the scheduling-coordinator fee and the reserve, $R_{\rm arb}$ the arbitrage, $R_{\rm bill}$ the bill savings, $\gamma$ the yearly O\&M share of the cost $C$, and $P_{\rm host}$ the host payment. The simple payback is $C/\mathrm{CF}$. The NPV is $\mathrm{CF}\,a(r,n)-C$ with annuity factor $a(r,n)=(1-(1+r)^{-n})/r$. The break-even RA price solves $\mathrm{NPV}=0$ for $\pi$. With the investment tax credit, $C$ becomes $(1-\tau_{\rm ITC})\,C$.
+
+\textit{Instance.} $C=18{,}717.7$~USD, $\tau_{\rm ITC}=0.30$, $\gamma=0.05$, $P_{\rm host}=120$~USD, $f_{SC}=0.05$, $f_{\rm res}=0.0031$, $r=7\%$, $n=15$~years.
+\clearpage

@@ -1,0 +1,51 @@
+\section{Overview}\label{sec:overview}
+\subsection{What \DPA\ Computes}
+\DPA\ answers four questions for a fleet of customer storage units in a distribution network.
+\begin{enumerate}[leftmargin=1.8em]
+\item \textbf{Restoration through ties.} A substation is lost. How much of its area can the neighbouring feeders pick up through normally open ties, and how much more when the units support the neighbours?
+\item \textbf{Bottleneck relief.} A line or transformer runs above its rating at the feeder peak. Which unit schedule keeps it within its rating, and with how much battery energy?
+\item \textbf{Home backup.} An outage lasts days. How long does each home with a unit stay powered, and what share of the outage hours does the fleet avoid?
+\item \textbf{Revenue and payback.} What net cash flow does one unit earn from capacity, ancillary-service and emergency programmes, arbitrage and bill savings, and how long is its payback?
+\end{enumerate}
+
+\subsection{The Physical Processes}
+Five processes set every result of the program. Each later chapter names the processes it models.
+\begin{description}[leftmargin=1.5em,style=nextline]
+\item[P1 Loss of source.] A substation outage removes the source of all its feeders at once. Every customer on them loses supply. The dead area keeps its load, which returns when the area is energized again.
+\item[P2 Transfer through ties.] Normally open tie switches connect the dead feeders to neighbouring live feeders. Closing a tie and the section switches behind it energizes dead sections from the neighbour. The neighbour's lines and transformers then carry their own load plus the picked-up load. The thermal ratings of these elements and the voltage limits along the path bound how much can be picked up.
+\item[P3 Net load reduction by the units.] A unit that discharges serves its own home first. Any surplus flows to the neighbours behind the same service transformer and on the same feeder. Both lower the net load that the upstream elements carry, at the hours when the unit discharges.
+\item[P4 Local limits of the units.] Discharge is limited by the inverter rating, the stored energy above the backup reserve and the export the service transformer can take. Export into a lightly loaded secondary raises the customer voltages. These limits act at the level of the service transformer, below the feeder.
+\item[P5 Islanded home supply.] A unit in a home that stays dead can still supply its own home, disconnected from the grid. The stored energy and the home load set how long the home stays powered.
+\end{description}
+Restoration uses P1 to P5. Bottleneck relief uses P2 to P4 in normal operation. Home backup uses P5. The revenue analysis uses the power and energy ratings that P4 sets.
+
+\subsection{The Built-In Case}
+The built-in case is the NREL SMART-DS San Francisco region P1U for 2017. Four substations (69/12.47~kV) supply ten feeders. The case has 8,896 customers, 7,338 of them residential, behind 1,873 service transformers. Each customer has a 15-minute load profile for the whole year (35,040 steps). The network is a three-phase unbalanced OpenDSS model with 67 normally open lines.
+\begin{center}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Feeder & Customers & Residential & Connected kW & Service transf. & Can host a unit \\
+\midrule
+hs0 -- 1469 & 1,073 & 1,021 & 10,579 & 209 & 392 \\
+hs0 -- 1470 & 743 & 594 & 12,419 & 190 & 259 \\
+hs0 -- 1472 & 421 & 146 & 14,726 & 213 & 94 \\
+hs0 -- 104, 942 & 50 & 8 & 7,660 & 33 & 5 \\
+hs1 -- 1324 & 2,507 & 2,074 & 21,603 & 475 & 454 \\
+hs1 -- 716 & 2,213 & 2,077 & 13,308 & 263 & 380 \\
+hs2 -- 813 & 1,661 & 1,344 & 15,887 & 365 & 344 \\
+hs3 -- 1696, 1824 & 228 & 74 & 15,507 & 125 & 24 \\
+\midrule
+Total & 8,896 & 7,338 & 111,689 & 1,873 & 1,952 \\
+\bottomrule
+\end{tabular}
+\end{center}
+A home can host a unit when its service transformer stays within its kVA rating with the units charging from 08:00 to 14:00 and discharging from 14:00 to 19:00 on every day of the year (Section~\ref{sec:m-host}). In the built-in case 1,952 of the 7,338 homes (26.6\%) can host the default unit.
+
+\subsection{Program Structure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{01_window.png}
+\caption{The main window: case and storage unit in the sidebar, the menus \ui{Start}, \ui{Analyses} and \ui{Help}, the page with the four analyses, and the status bar.}\label{fig:window}
+\end{figure}
+The program has two parts. The computation part (Python) holds the case, the OpenDSS engine, the linear programs and the analyses. The interface part (HTML and JavaScript, shown in a desktop window) holds the forms, charts, tables and maps. The two parts exchange data only on the local computer. A run starts a worker process, which compiles the network in OpenDSS, computes, and returns the result. The program saves every finished run with its inputs.
+\clearpage

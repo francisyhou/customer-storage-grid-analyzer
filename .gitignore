@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+build/
+dist/
+cases/*/profiles.npz
+.DS_Store
+docs/manual/*.aux
+docs/manual/*.log
+docs/manual/*.out
+docs/manual/*.toc
+docs/manual/build.log
+docs/manual/*.pdf

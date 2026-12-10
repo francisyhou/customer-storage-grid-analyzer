@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer Storage Grid Analyzer · Customer Storage in Distribution Grids</title>
+<link rel="icon" href="dpa_logo.svg">
+<link rel="stylesheet" href="style.css">
+<script src="plotly.min.js"></script>
+</head>
+<body>
+<div id="app">
+  <aside id="side">
+    <div class="side-title">Case</div>
+    <select id="caseSel"></select>
+    <div class="side-note" id="caseNote"></div>
+    <div class="side-title">Storage unit</div>
+    <div class="form" id="unitForm"></div>
+    <div class="side-note" id="unitNote"></div>
+    <button class="small ghost" id="unitReset">Reset unit to defaults</button>
+    <div class="side-foot">Customer Storage Grid Analyzer&trade; v<span class="ver"></span><br>&copy; 2026 Dr. Francis Yunhe Hou</div>
+  </aside>
+  <div id="mainwrap">
+    <nav id="topnav">
+      <div class="menu"><button>Start <span class="caret">&#9662;</span></button><div class="drop">
+        <a data-page="case">Case and network</a><a data-page="results">Saved results</a></div></div>
+      <div class="menu"><button>Analyses <span class="caret">&#9662;</span></button><div class="drop">
+        <a data-page="restoration">Restoration through ties</a><a data-page="relief">Bottleneck relief</a>
+        <a data-page="ride">Home backup</a><a data-page="finance">Revenue and payback</a></div></div>
+      <div class="menu"><button>Help <span class="caret">&#9662;</span></button><div class="drop">
+        <a data-act="manual">User manual (PDF)</a><a data-page="about">About</a></div></div>
+      <div class="navpage" id="navpage"></div>
+    </nav>
+    <main id="main">
+      <div class="gheader"><img src="dpa_logo.svg" alt=""><div class="name">Customer Storage Grid Analyzer<sup>&trade;</sup></div>
+        <div><div class="sub">Restoration, relief and backup with customer storage in distribution grids</div>
+        <div class="verline">Version <span class="ver"></span> &nbsp;|&nbsp; &copy; 2026 Dr. Francis Yunhe Hou</div></div></div>
+      <section id="page-case" class="page active"></section>
+      <section id="page-restoration" class="page"></section>
+      <section id="page-relief" class="page"></section>
+      <section id="page-ride" class="page"></section>
+      <section id="page-finance" class="page"></section>
+      <section id="page-results" class="page"></section>
+      <section id="page-about" class="page"></section>
+    </main>
+  </div>
+</div>
+<div id="status">
+  <span id="stReady" class="ok">Ready</span>
+  <span id="jobbar" class="hidden"><span id="jobtext"></span><span class="bar"><span id="jobfill"></span></span><button id="jobcancel" class="small ghost">Cancel</button></span>
+  <span id="stCase" class="mid"></span>
+  <span>Customer Storage Grid Analyzer v<span class="ver"></span></span>
+</div>
+<div id="toast" class="hidden"></div>
+<script src="app.js"></script>
+</body>
+</html>

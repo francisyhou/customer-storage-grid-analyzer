@@ -1,0 +1,12 @@
+\section{Questions and Troubleshooting}\label{sec:faq}
+\begin{description}[leftmargin=1.5em,style=nextline]
+\item[Why do two modes take twice as long?] Each mode runs its own growth from an empty plan, with its own power flows.
+\item[Why is the restored load with units not the old value plus the unit discharge?] Only discharge that lowers the flow through the binding element adds sections. Discharge on feeders whose ties are already limited by their reach adds nothing (Example~1).
+\item[Can the units restore a feeder that has no tie?] No. Every restored section is energized from a live feeder. Units on sections that stay dead supply only their own homes.
+\item[What does a voltage limit in the growth log mean?] A node of a live or picked-up section left $[v_{\min},v_{\max}]$ at some step of the window. Lowering the export (screening) or a wider limit may let the tie grow further.
+\item[macOS says the app cannot be opened.] Right-click the app, choose \ui{Open}, then \ui{Open} again (Section~\ref{sec:install}).
+\item[The window does not open.] Start the program from the source with \texttt{--browser}.
+\item[A run stops with an error.] The message appears in the result area. The most common cause is an element name that does not exist in the model.
+\item[Not enough disk space.] Each prepared case needs about 1.1~GB in the data folder.
+\end{description}
+\clearpage

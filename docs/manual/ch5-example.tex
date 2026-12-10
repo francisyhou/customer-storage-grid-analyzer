@@ -1,0 +1,116 @@
+\section{Worked Examples}\label{sec:example}
+This chapter runs six cases on the built-in network from start to end, before the general methods of Chapter~\ref{sec:methods}. Each example gives the case, the physics that sets the result, the result with its interpretation, and the steps in the program. Every number is computed by \DPA\ (\texttt{Doc/manual/gen\_numbers.py} reads the saved runs).
+
+\subsection{Example 1: Substation hs1 Lost on a Winter Afternoon}\label{sec:ex1}
+\textbf{Case.} Substation hs1 is lost at 13:00 on 20 December 2017 (the calendar date of the San Francisco outage of December 2025). Its two feeders, 1324 and 716, serve \RAarea\ customers with a demand of \RAdem~MW. Four external ties connect them to feeder 813 of hs2 and feeders 1696 and 1824 of hs3. A fleet of units sits in 10\% of the residential homes of every feeder, drawn from the homes that can host a unit: \RAunits\ units, \RAunitsArea\ of them in the outage area and \RAunitsRecv\ on the receiving feeders. The outage window is 2~h. Every 15-minute step of the window is checked by a three-phase power flow.
+
+\textbf{Physics.} P1 removes the source of the two feeders. P2 lets the receiving feeders pick up dead sections until one of their elements reaches its rating. P3 lets the units on the receiving feeders and on picked-up sections lower the load of those elements. Each unit discharges $p_s=\RApsup$~kW, the power it can hold for 4~h above the backup reserve.
+
+\textbf{Results without units.} The ties restore \RAnoneN\ customers and \RAnoneMW~MW. The tie to feeder 813 through switch \texttt{p1udt1185--p1udt1711} carries most of it (\RAbigTieCustNone\ customers). Its growth stops at the thermal limit of \RAlimitElNone. The ties to feeders 1696 and 1824 pick up every section behind them, so they are limited by the reach of the tie, not by load.
+
+\textbf{Results with coordinated support.} Of the three dispatch rules (Section~\ref{sec:m-rest}), full support restores the most. The ties restore \RAxN\ customers and \RAxMW~MW, \RAgainPct\% more load ($+\RAgainMW$~MW). The tie to feeder 813 now carries \RAbigTieCust\ customers in \RAbigTieSec\ sections. Its growth stops at \RAlimitEl. The critical-load proxy rises from \RAcritNone\% to \RAcritX\% restored, and to \RAcritBkX\% when home backup is counted. Energy not served in the window falls from \RAeensNone\ to \RAeensX~MWh. Of the \RAadded\ customers added by the units, \RAaddedNoUnit\% have no unit. The fleet therefore restores mainly its neighbours, not itself.
+
+\textbf{Interpretation.} The fleet discharges \RAfleetMW~MW on average. Each MW of discharge adds \RAratio~MW of restored load. The ratio is below one because only discharge that lowers the flow through the binding element on feeder 813 adds sections. The ties to feeders 1696 and 1824 were already limited by their reach. The export screening reduced the export cap of \RAcapped\ units, where export would have raised the voltage of a neighbour above 1.058~pu (P4). The run checked \RAchecks\ candidate plans per mode and took \RAsec~s.
+
+\textbf{In \DPA.} Menu \ui{Analyses > Restoration through ties}. \ui{Outage}: \ui{Substation hs1 lost}. \ui{Start time}: \ui{2017-12-20 13:00 PST}. Other inputs at their defaults. Press \ui{Run} (Figures~\ref{fig:rs-form} to \ref{fig:rs-tab}).
+
+\subsection{Example 2: Two Substations Lost (Mission-Type Case)}\label{sec:ex2}
+\textbf{Case.} Substations hs0 and hs1 are lost together at 13:00 on Saturday 16 December 2017. Substation hs0 has no tie to a live feeder and waits for repair. The area of hs1 (demand \RAdem~MW at this hour in Example~1, \MXdem~MW here) is restored through its four ties. The fleet is a targeted placement: \MXunits\ homes on the hs1 feeders and on the receiving feeders. The discharge envelope holds at every service transformer and phase.
+
+\textbf{Physics.} As in Example~1, plus the envelope: the units behind a service transformer discharge in total at most 95\% of the load behind it on each phase. No power then flows back through any service transformer, whatever the switching state.
+
+\textbf{Results.} The ties restore \MXnoneN\ customers and \MXnoneMW~MW without units, and \MXxN\ customers and \MXxMW~MW with support (+\MXgainPct\%). The critical-load proxy rises from \MXcritNone\% to \MXcritX\%. Of the customers added by the units, \MXaddedNoUnit\% have no unit. The targeted placement puts more units where the tie limits bind. The gain is therefore slightly larger than in Example~1, although the envelope caps the discharge of each unit at the load behind its transformer.
+
+\textbf{In \DPA.} \ui{Outage}: \ui{Substations hs0 and hs1 lost}. \ui{Start time}: \ui{2017-12-16 13:00 PST}. \ui{Placement}: \ui{Mission-type targeted placement}. \ui{Network and control settings > Discharge envelope}: \ui{Each service transformer and phase} (Figure~\ref{fig:mx}).
+
+\subsection{Example 3: Bottleneck on Feeder 813}\label{sec:ex3}
+\textbf{Case.} The substation conductor of feeder 813 (\texttt{Line.sb1\_p1uhs2\_1247\_35}) is rated \RLrated~A. On 1 September 2017, a hot Friday, it exceeds its rating. Units sit in 10\% of the residential homes of feeder 813: \RLunits\ units with a sustained discharge of \RLpfourh~MW in total.
+
+\textbf{Physics.} P3 in normal operation. The feeder current falls when the units discharge, but only at the hours when they discharge. The overload lasts from \RLovStart\ to \RLovEnd\ local time and peaks at \RLnonePct\% at \RLpeakTime.
+
+\textbf{Results.}
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & Highest & Minutes & Overload & Unit discharge \\
+Schedule & loading & above 100\% & (A$\cdot$h) & (MWh) \\
+\midrule
+No units & \RLnonePct\% & \RLnoneMin & \RLnoneAh & -- \\
+Own load 16--21~h & \RLtouPct\% & \RLtouMin & \RLtouAh & \RLtouMWh \\
+Market block 16--20~h & \RLmktPct\% & \RLmktMin & \RLmktAh & \RLmktMWh \\
+Program, no export & \RLxzPct\% & \RLxzMin & \RLxzAh & \RLxzMWh \\
+Program, export & \RLxtPct\% & \RLxtMin & \RLxtAh & \RLxtMWh \\
+\bottomrule
+\end{tabular}
+\end{center}
+\textbf{Interpretation.} The fixed schedules start at 16:00, but the overload starts at \RLovStart. They shorten the overload but leave the peak almost unchanged. The market block discharges \RLmktMWh~MWh and still leaves \RLmktPct\%. The linear program discharges only when and where the element needs it. It removes the overload with \RLxtMWh~MWh, \RLenergyRatio\ times less energy than the market block. Timing, not energy, decides the relief. The market block also raises the highest customer voltage to \RLmktVmax~pu because it exports at midday load.
+
+\textbf{In \DPA.} Menu \ui{Analyses > Bottleneck relief}. The element, rating, feeder and day are preset. Press \ui{Run} (Figures~\ref{fig:rl-form} and \ref{fig:rl-res}).
+
+\subsection{Example 4: Home Backup Through a 63-Hour Outage}\label{sec:ex4}
+\textbf{Case.} The \RDhomes\ homes with a unit on the hs1 feeders (Mission-type placement) lose supply at 13:00 on 16 December 2017 for 63.45~h, the duration of the San Francisco outage of December 2025. Each unit starts at the state of charge that the market dispatch leaves on December Saturdays at 13:00 (mean \RDsocMean, 10th percentile \RDsocTen) and discharges down to 5\%.
+
+\textbf{Physics.} P5. A home stays powered while its cumulative load stays below its usable energy. The homes use \RDeFifty~kWh in the 63.45~h at the median (10th and 90th percentiles \RDeTen\ and \RDeNinety~kWh). The mean home load is \RDload~kW.
+
+\textbf{Results.}
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Unit, share of load kept & Powered at 13~h & at 24~h & for 63.45~h & Outage hours avoided \\
+\midrule
+79.8~kWh unit, full load & \RDuThirteen\% & \RDuTwentyFour\% & \RDuEnd\% & \RDuAvoid\% \\
+79.8~kWh unit, half load & \RDuhThirteen\% & \RDuhTwentyFour\% & \RDuhEnd\% & \RDuhAvoid\% \\
+13.5~kWh battery, full load & \RDsThirteen\% & \RDsTwentyFour\% & \RDsEnd\% & \RDsAvoid\% \\
+13.5~kWh battery, half load & \RDshThirteen\% & \RDshTwentyFour\% & \RDshEnd\% & \RDshAvoid\% \\
+\bottomrule
+\end{tabular}
+\end{center}
+\textbf{Interpretation.} With the event curve of December 2025, an affected customer is out for \RDexp~h on average. Most customers are restored within the first day. Ride-through for 24~h therefore avoids most of the outage hours. The 79.8~kWh unit keeps \RDuTwentyFour\% of the homes powered at 24~h and avoids \RDuAvoid\% of the outage hours. A 13.5~kWh battery keeps \RDsTwentyFour\% powered at 24~h. Shedding half the load raises the share that rides through the whole event from \RDuEnd\% to \RDuhEnd\%.
+
+\textbf{In \DPA.} Menu \ui{Analyses > Home backup}. \ui{State of charge at the start}: \ui{Spread from the market dispatch}. Press \ui{Run} (Figures~\ref{fig:rd-form} and \ref{fig:rd-res}).
+
+\subsection{Example 5: Revenue and Payback per Unit}\label{sec:ex5}
+\textbf{Case.} One unit at the installed cost of 18,717.7~USD. Resource adequacy (RA) at 10.11~USD/kW-month, the 2026 benchmark. Other inputs at their defaults (Section~\ref{sec:m-fin}).
+
+\textbf{Results.}
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & Net cash flow & Payback & Payback with & Break-even RA \\
+Scenario & (USD/yr) & (yr) & ITC (yr) & (USD/kW-mo) \\
+\midrule
+Home, current counting rules & \FNeoneCF & -- & -- & \FNeoneBE \\
+Home, storage-type qualification & \FNetwoCF & \FNetwoPB & \FNetwoPBitc & \FNetwoBE \\
+Home, + ancillary services & \FNasCF & \FNasPB & \FNasPBitc & \FNasBE \\
+Home, + AS + ELRP 60~h & \FNelrpCF & \FNelrpPB & \FNelrpPBitc & \FNelrpBE \\
+Commercial site & \FNciCF & \FNciPB & \FNciPBitc & \FNciBE \\
+Commercial + B-19 demand savings & \FNbnineCF & \FNbninePB & \FNbninePBitc & \FNbnineBE \\
+Company base case (RA 26, 17.7~kW) & \FNcoCF & \FNcoPB & \FNcoPBitc & \FNcoBE \\
+\bottomrule
+\end{tabular}
+\end{center}
+\textbf{Interpretation.} Under current counting rules a home unit qualifies for 1.789~kW and earns less than its O\&M. Storage-type qualification counts the 4-hour power of \RApsup~kW and brings the payback to \FNetwoPB~years (\FNetwoPBitc\ with ITC). Ancillary services and emergency load reduction shorten it further. At commercial sites the demand-charge savings dominate. The company base case assumes 17.7~kW at 26~USD/kW-month, about 2.6 times the 2026 benchmark price.
+
+\textbf{In \DPA.} Menu \ui{Analyses > Revenue and payback} (Figure~\ref{fig:fin}).
+
+\subsection{Example 6: How the Gain Grows with the Fleet}\label{sec:ex6}
+\textbf{Case.} Example~1 with coordinated support, fleet shares 0 to 20\% of the residential homes.
+
+\textbf{Results.}
+\begin{center}
+\begin{tabular}{@{}rrrrrlrr@{}}
+\toprule
+ & & \multicolumn{3}{c}{Restored (MW)} & & & \\
+\cmidrule(lr){3-5}
+Share & Units & Full & Local load & Best & Rule used & Customers & Critical (\%) \\
+\midrule
+\csname @@input\endcsname sweep_table.tex 
+\bottomrule
+\end{tabular}
+\end{center}
+\textbf{Interpretation.} The restored load does not grow steadily with the fleet. Up to 10\% of the homes, full support restores the most, and the gain grows with the share. At 15\%, full support fails at the first section. The export of the many units on one lateral overloads a line of that lateral, so the plan check rejects the first candidate plan and the growth stops at 0~MW. Support within local load avoids this reverse flow. It restores 4.84~MW at 15\% and 6.07~MW at 20\%. It restores less than full support at 10\%, because each unit then covers only the load behind its own service transformer.
+
+Two facts follow. First, more units do not by themselves restore more load. The dispatch must respect the thermal limits of the laterals that carry the unit export. Second, neither simple rule is best at every share. The program therefore keeps the best of the rules (Section~\ref{sec:m-rest}). A dispatch optimized per unit could restore more than either rule. The program does not compute it.
+
+\textbf{In \DPA.} \ui{Parameter sweep}, parameter \ui{Fleet share}, values \texttt{0, 0.05, 0.10, 0.15, 0.20}, mode \ui{coordinated support} only (Figure~\ref{fig:sweep}).
+\clearpage

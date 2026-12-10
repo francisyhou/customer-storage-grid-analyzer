@@ -1,0 +1,2 @@
+- `smoke_api.py <port>`: runs against a running program (source or packaged).
+- `t_restore.py '<json params>' <out.json>`, `t_relief.py`, `t_import.py '<json>'`: engine tests from the source tree; set DPA_DATA_DIR to a scratch folder.

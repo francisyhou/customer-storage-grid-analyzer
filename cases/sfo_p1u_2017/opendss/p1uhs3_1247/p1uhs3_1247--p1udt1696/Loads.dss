@@ -1,0 +1,622 @@
+New Load.load_p1ulv3737 conn=wye bus1=p1ulv3737.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=51.31954543497706 kvar=11.460375127756427 Phases=3 yearly=com_kw_34319_pu
+
+New Load.load_p1ulv6230 conn=wye bus1=p1ulv6230.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=213.44676227694683 kvar=24.247290394328864 Phases=3 yearly=com_kw_39864_pu
+
+New Load.load_p1ulv6234 conn=wye bus1=p1ulv6234.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=32.588022241350096 kvar=3.8538905810952664 Phases=3 yearly=res_kw_9390_pu
+
+New Load.load_p1ulv6235 conn=wye bus1=p1ulv6235.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=50.84461753019035 kvar=2.7723681687312953 Phases=3 yearly=com_kw_39279_pu
+
+New Load.load_p1ulv6236 conn=wye bus1=p1ulv6236.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=155.90165934229054 kvar=42.77329574103947 Phases=3 yearly=com_kw_2206_pu
+
+New Load.load_p1ulv6237 conn=wye bus1=p1ulv6237.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=279.1674489239832 kvar=46.301696953990316 Phases=3 yearly=com_kw_31610_pu
+
+New Load.load_p1ulv6410 conn=wye bus1=p1ulv6410.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=53.72711297414487 kvar=12.952788759387426 Phases=3 yearly=com_kw_34252_pu
+
+New Load.load_p1ulv6411_1 conn=wye bus1=p1ulv6411.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=7.560411797730177 kvar=1.7853907008497887 Phases=1 yearly=com_kw_22526_pu
+
+New Load.load_p1ulv6411_2 conn=wye bus1=p1ulv6411.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=7.560411797730177 kvar=1.7853907008497887 Phases=1 yearly=com_kw_22526_pu
+
+New Load.load_p1ulv6412_1 conn=wye bus1=p1ulv6412.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=6.027963131929785 kvar=1.7783903541952457 Phases=1 yearly=com_kw_20964_pu
+
+New Load.load_p1ulv6412_2 conn=wye bus1=p1ulv6412.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=6.027963131929785 kvar=1.7783903541952457 Phases=1 yearly=com_kw_20964_pu
+
+New Load.load_p1ulv6413 conn=wye bus1=p1ulv6413.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=15.842792788068666 kvar=6.183429410027255 Phases=3 yearly=res_kw_1511_pu
+
+New Load.load_p1ulv6414_1 conn=wye bus1=p1ulv6414.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=5.821865691039318 kvar=0.7575831128375595 Phases=1 yearly=res_kw_6561_pu
+
+New Load.load_p1ulv6414_2 conn=wye bus1=p1ulv6414.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=5.821865691039318 kvar=0.7575831128375595 Phases=1 yearly=res_kw_6561_pu
+
+New Load.load_p1ulv6415_1 conn=wye bus1=p1ulv6415.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9595819293009002 kvar=0.7077783084721069 Phases=1 yearly=com_kw_16870_pu
+
+New Load.load_p1ulv6415_2 conn=wye bus1=p1ulv6415.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9595819293009002 kvar=0.7077783084721069 Phases=1 yearly=com_kw_16870_pu
+
+New Load.load_p1ulv6416_1 conn=wye bus1=p1ulv6416.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2197279730888728 kvar=0.9517869118851209 Phases=1 yearly=res_kw_12912_pu
+
+New Load.load_p1ulv6416_2 conn=wye bus1=p1ulv6416.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2197279730888728 kvar=0.9517869118851209 Phases=1 yearly=res_kw_12912_pu
+
+New Load.load_p1ulv6417_1 conn=wye bus1=p1ulv6417.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2794053962019707 kvar=0.6067858239472801 Phases=1 yearly=res_kw_13779_pu
+
+New Load.load_p1ulv6417_2 conn=wye bus1=p1ulv6417.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2794053962019707 kvar=0.6067858239472801 Phases=1 yearly=res_kw_13779_pu
+
+New Load.load_p1ulv6418_1 conn=wye bus1=p1ulv6417.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.3777351926729362 kvar=0.5211287103821222 Phases=1 yearly=res_kw_6674_pu
+
+New Load.load_p1ulv6418_2 conn=wye bus1=p1ulv6417.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.3777351926729362 kvar=0.5211287103821222 Phases=1 yearly=res_kw_6674_pu
+
+New Load.load_p1ulv6419_1 conn=wye bus1=p1ulv6419.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.8054031246188913 kvar=0.5115581442986308 Phases=1 yearly=res_kw_4484_pu
+
+New Load.load_p1ulv6419_2 conn=wye bus1=p1ulv6419.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.8054031246188913 kvar=0.5115581442986308 Phases=1 yearly=res_kw_4484_pu
+
+New Load.load_p1ulv6420_1 conn=wye bus1=p1ulv6420.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2794053962019707 kvar=0.6067858239472801 Phases=1 yearly=res_kw_13779_pu
+
+New Load.load_p1ulv6420_2 conn=wye bus1=p1ulv6420.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2794053962019707 kvar=0.6067858239472801 Phases=1 yearly=res_kw_13779_pu
+
+New Load.load_p1ulv6421_1 conn=wye bus1=p1ulv6421.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.1922642193034703 kvar=0.4934353373275962 Phases=1 yearly=res_kw_7402_pu
+
+New Load.load_p1ulv6421_2 conn=wye bus1=p1ulv6421.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.1922642193034703 kvar=0.4934353373275962 Phases=1 yearly=res_kw_7402_pu
+
+New Load.load_p1ulv6422_1 conn=wye bus1=p1ulv6422.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.3760123129527069 kvar=0.44396992006262304 Phases=1 yearly=res_kw_9559_pu
+
+New Load.load_p1ulv6422_2 conn=wye bus1=p1ulv6422.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.3760123129527069 kvar=0.44396992006262304 Phases=1 yearly=res_kw_9559_pu
+
+New Load.load_p1ulv6423_1 conn=wye bus1=p1ulv6423.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=10.065389174833257 kvar=1.388169423569386 Phases=1 yearly=res_kw_8054_pu
+
+New Load.load_p1ulv6423_2 conn=wye bus1=p1ulv6423.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=10.065389174833257 kvar=1.388169423569386 Phases=1 yearly=res_kw_8054_pu
+
+New Load.load_p1ulv6424_1 conn=wye bus1=p1ulv6424.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.280039573246591 kvar=0.4409638118681807 Phases=1 yearly=res_kw_14070_pu
+
+New Load.load_p1ulv6424_2 conn=wye bus1=p1ulv6424.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.280039573246591 kvar=0.4409638118681807 Phases=1 yearly=res_kw_14070_pu
+
+New Load.load_p1ulv6425_1 conn=wye bus1=p1ulv6424.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=0.5239775058541041 kvar=0.3111864972925237 Phases=1 yearly=res_kw_5486_pu
+
+New Load.load_p1ulv6425_2 conn=wye bus1=p1ulv6424.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=0.5239775058541041 kvar=0.3111864972925237 Phases=1 yearly=res_kw_5486_pu
+
+New Load.load_p1ulv6426_1 conn=wye bus1=p1ulv6426.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9692177523483556 kvar=1.3796784526369725 Phases=1 yearly=res_kw_1058_pu
+
+New Load.load_p1ulv6426_2 conn=wye bus1=p1ulv6426.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9692177523483556 kvar=1.3796784526369725 Phases=1 yearly=res_kw_1058_pu
+
+New Load.load_p1ulv6427_1 conn=wye bus1=p1ulv6427.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.755495880878298 kvar=0.8407875084535026 Phases=1 yearly=res_kw_8724_pu
+
+New Load.load_p1ulv6427_2 conn=wye bus1=p1ulv6427.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.755495880878298 kvar=0.8407875084535026 Phases=1 yearly=res_kw_8724_pu
+
+New Load.load_p1ulv6428_1 conn=wye bus1=p1ulv6428.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2794053962019707 kvar=0.6067858239472801 Phases=1 yearly=res_kw_13779_pu
+
+New Load.load_p1ulv6428_2 conn=wye bus1=p1ulv6428.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2794053962019707 kvar=0.6067858239472801 Phases=1 yearly=res_kw_13779_pu
+
+New Load.load_p1ulv6429_1 conn=wye bus1=p1ulv6429.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.9578032063318456 kvar=0.1223423608230762 Phases=1 yearly=res_kw_3437_pu
+
+New Load.load_p1ulv6429_2 conn=wye bus1=p1ulv6429.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.9578032063318456 kvar=0.1223423608230762 Phases=1 yearly=res_kw_3437_pu
+
+New Load.load_p1ulv6430_1 conn=wye bus1=p1ulv6430.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=7.076926506410413 kvar=0.21790228481198362 Phases=1 yearly=res_kw_13318_pu
+
+New Load.load_p1ulv6430_2 conn=wye bus1=p1ulv6430.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=7.076926506410413 kvar=0.21790228481198362 Phases=1 yearly=res_kw_13318_pu
+
+New Load.load_p1ulv6431_1 conn=wye bus1=p1ulv6431.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2794053962019707 kvar=0.6067858239472801 Phases=1 yearly=res_kw_13779_pu
+
+New Load.load_p1ulv6431_2 conn=wye bus1=p1ulv6431.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2794053962019707 kvar=0.6067858239472801 Phases=1 yearly=res_kw_13779_pu
+
+New Load.load_p1ulv6432_1 conn=wye bus1=p1ulv6432.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9198537310414663 kvar=0.8777739886322837 Phases=1 yearly=res_kw_937_pu
+
+New Load.load_p1ulv6432_2 conn=wye bus1=p1ulv6432.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9198537310414663 kvar=0.8777739886322837 Phases=1 yearly=res_kw_937_pu
+
+New Load.load_p1ulv6433_1 conn=wye bus1=p1ulv6432.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9692177523483556 kvar=1.3796784526369725 Phases=1 yearly=res_kw_1058_pu
+
+New Load.load_p1ulv6433_2 conn=wye bus1=p1ulv6432.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9692177523483556 kvar=1.3796784526369725 Phases=1 yearly=res_kw_1058_pu
+
+New Load.load_p1ulv6434_1 conn=wye bus1=p1ulv6434.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=8.059528348273657 kvar=1.284694879604401 Phases=1 yearly=res_kw_1226_pu
+
+New Load.load_p1ulv6434_2 conn=wye bus1=p1ulv6434.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=8.059528348273657 kvar=1.284694879604401 Phases=1 yearly=res_kw_1226_pu
+
+New Load.load_p1ulv6435_1 conn=wye bus1=p1ulv6434.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=8.059528348273657 kvar=1.284694879604401 Phases=1 yearly=res_kw_1226_pu
+
+New Load.load_p1ulv6435_2 conn=wye bus1=p1ulv6434.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=8.059528348273657 kvar=1.284694879604401 Phases=1 yearly=res_kw_1226_pu
+
+New Load.load_p1ulv6436_1 conn=wye bus1=p1ulv6436.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.1304580188456534 kvar=0.5777331540368305 Phases=1 yearly=res_kw_8040_pu
+
+New Load.load_p1ulv6436_2 conn=wye bus1=p1ulv6436.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.1304580188456534 kvar=0.5777331540368305 Phases=1 yearly=res_kw_8040_pu
+
+New Load.load_p1ulv6437_1 conn=wye bus1=p1ulv6437.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.1514968493304885 kvar=0.3758237862315708 Phases=1 yearly=res_kw_8588_pu
+
+New Load.load_p1ulv6437_2 conn=wye bus1=p1ulv6437.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.1514968493304885 kvar=0.3758237862315708 Phases=1 yearly=res_kw_8588_pu
+
+New Load.load_p1ulv6438_1 conn=wye bus1=p1ulv6438.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=5.910865172074645 kvar=1.908467108439831 Phases=1 yearly=res_kw_15019_pu
+
+New Load.load_p1ulv6438_2 conn=wye bus1=p1ulv6438.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=5.910865172074645 kvar=1.908467108439831 Phases=1 yearly=res_kw_15019_pu
+
+New Load.load_p1ulv6439_1 conn=wye bus1=p1ulv6439.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.9578032063318456 kvar=0.1223423608230762 Phases=1 yearly=res_kw_3437_pu
+
+New Load.load_p1ulv6439_2 conn=wye bus1=p1ulv6439.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.9578032063318456 kvar=0.1223423608230762 Phases=1 yearly=res_kw_3437_pu
+
+New Load.load_p1ulv6440_1 conn=wye bus1=p1ulv6440.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9595819293009002 kvar=0.7077783084721069 Phases=1 yearly=com_kw_16870_pu
+
+New Load.load_p1ulv6440_2 conn=wye bus1=p1ulv6440.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9595819293009002 kvar=0.7077783084721069 Phases=1 yearly=com_kw_16870_pu
+
+New Load.load_p1ulv6441_1 conn=wye bus1=p1ulv6440.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=6.626605981845406 kvar=0.34866809833118734 Phases=1 yearly=res_kw_8366_pu
+
+New Load.load_p1ulv6441_2 conn=wye bus1=p1ulv6440.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=6.626605981845406 kvar=0.34866809833118734 Phases=1 yearly=res_kw_8366_pu
+
+New Load.load_p1ulv6442_1 conn=wye bus1=p1ulv6442.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.9578032063318456 kvar=0.1223423608230762 Phases=1 yearly=res_kw_3437_pu
+
+New Load.load_p1ulv6442_2 conn=wye bus1=p1ulv6442.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.9578032063318456 kvar=0.1223423608230762 Phases=1 yearly=res_kw_3437_pu
+
+New Load.load_p1ulv6443_1 conn=wye bus1=p1ulv6443.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=4.056165555655607 kvar=0.5078445588971423 Phases=1 yearly=res_kw_13087_pu
+
+New Load.load_p1ulv6443_2 conn=wye bus1=p1ulv6443.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=4.056165555655607 kvar=0.5078445588971423 Phases=1 yearly=res_kw_13087_pu
+
+New Load.load_p1ulv6444_1 conn=wye bus1=p1ulv6444.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=4.9870480791072405 kvar=0.5244424935007961 Phases=1 yearly=res_kw_13301_pu
+
+New Load.load_p1ulv6444_2 conn=wye bus1=p1ulv6444.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=4.9870480791072405 kvar=0.5244424935007961 Phases=1 yearly=res_kw_13301_pu
+
+New Load.load_p1ulv6445_1 conn=wye bus1=p1ulv6445.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=7.588453237271023 kvar=2.2118750708077806 Phases=1 yearly=res_kw_12001_pu
+
+New Load.load_p1ulv6445_2 conn=wye bus1=p1ulv6445.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=7.588453237271023 kvar=2.2118750708077806 Phases=1 yearly=res_kw_12001_pu
+
+New Load.load_p1ulv6446_1 conn=wye bus1=p1ulv6445.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.4882615061120958 kvar=0.37728616624293043 Phases=1 yearly=res_kw_7409_pu
+
+New Load.load_p1ulv6446_2 conn=wye bus1=p1ulv6445.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.4882615061120958 kvar=0.37728616624293043 Phases=1 yearly=res_kw_7409_pu
+
+New Load.load_p1ulv6447_1 conn=wye bus1=p1ulv6447.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.412552490974452 kvar=0.10305966220108773 Phases=1 yearly=res_kw_910_pu
+
+New Load.load_p1ulv6447_2 conn=wye bus1=p1ulv6447.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.412552490974452 kvar=0.10305966220108773 Phases=1 yearly=res_kw_910_pu
+
+New Load.load_p1ulv6448_1 conn=wye bus1=p1ulv6448.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2794053962019707 kvar=0.6067858239472801 Phases=1 yearly=res_kw_13779_pu
+
+New Load.load_p1ulv6448_2 conn=wye bus1=p1ulv6448.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2794053962019707 kvar=0.6067858239472801 Phases=1 yearly=res_kw_13779_pu
+
+New Load.load_p1ulv6449_1 conn=wye bus1=p1ulv6449.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.8408769415361745 kvar=0.05938716678885563 Phases=1 yearly=res_kw_14068_pu
+
+New Load.load_p1ulv6449_2 conn=wye bus1=p1ulv6449.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.8408769415361745 kvar=0.05938716678885563 Phases=1 yearly=res_kw_14068_pu
+
+New Load.load_p1ulv6450_1 conn=wye bus1=p1ulv6450.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.1304580188456534 kvar=0.5777331540368305 Phases=1 yearly=res_kw_8040_pu
+
+New Load.load_p1ulv6450_2 conn=wye bus1=p1ulv6450.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.1304580188456534 kvar=0.5777331540368305 Phases=1 yearly=res_kw_8040_pu
+
+New Load.load_p1ulv6451_1 conn=wye bus1=p1ulv6450.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=8.059528348273657 kvar=1.284694879604401 Phases=1 yearly=res_kw_1226_pu
+
+New Load.load_p1ulv6451_2 conn=wye bus1=p1ulv6450.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=8.059528348273657 kvar=1.284694879604401 Phases=1 yearly=res_kw_1226_pu
+
+New Load.load_p1ulv6452_1 conn=wye bus1=p1ulv6452.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9692177523483556 kvar=1.3796784526369725 Phases=1 yearly=res_kw_1058_pu
+
+New Load.load_p1ulv6452_2 conn=wye bus1=p1ulv6452.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9692177523483556 kvar=1.3796784526369725 Phases=1 yearly=res_kw_1058_pu
+
+New Load.load_p1ulv6453_1 conn=wye bus1=p1ulv6453.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=5.7150064559468605 kvar=0.5325351899035656 Phases=1 yearly=res_kw_8226_pu
+
+New Load.load_p1ulv6453_2 conn=wye bus1=p1ulv6453.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=5.7150064559468605 kvar=0.5325351899035656 Phases=1 yearly=res_kw_8226_pu
+
+New Load.load_p1ulv6454_1 conn=wye bus1=p1ulv6454.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.7214262698554514 kvar=0.9962484482506253 Phases=1 yearly=res_kw_5332_pu
+
+New Load.load_p1ulv6454_2 conn=wye bus1=p1ulv6454.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.7214262698554514 kvar=0.9962484482506253 Phases=1 yearly=res_kw_5332_pu
+
+New Load.load_p1ulv6455_1 conn=wye bus1=p1ulv6455.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2420943668792603 kvar=0.45249773761078904 Phases=1 yearly=res_kw_2636_pu
+
+New Load.load_p1ulv6455_2 conn=wye bus1=p1ulv6455.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2420943668792603 kvar=0.45249773761078904 Phases=1 yearly=res_kw_2636_pu
+
+New Load.load_p1ulv6456_1 conn=wye bus1=p1ulv6456.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.3760123129527069 kvar=0.44396992006262304 Phases=1 yearly=res_kw_9559_pu
+
+New Load.load_p1ulv6456_2 conn=wye bus1=p1ulv6456.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.3760123129527069 kvar=0.44396992006262304 Phases=1 yearly=res_kw_9559_pu
+
+New Load.load_p1ulv6457_1 conn=wye bus1=p1ulv6456.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.652460943270407 kvar=0.40890166463506256 Phases=1 yearly=res_kw_12300_pu
+
+New Load.load_p1ulv6457_2 conn=wye bus1=p1ulv6456.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.652460943270407 kvar=0.40890166463506256 Phases=1 yearly=res_kw_12300_pu
+
+New Load.load_p1ulv6458_1 conn=wye bus1=p1ulv6458.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2794053962019707 kvar=0.6067858239472801 Phases=1 yearly=res_kw_13779_pu
+
+New Load.load_p1ulv6458_2 conn=wye bus1=p1ulv6458.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2794053962019707 kvar=0.6067858239472801 Phases=1 yearly=res_kw_13779_pu
+
+New Load.load_p1ulv6459_1 conn=wye bus1=p1ulv6459.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.8054031246188913 kvar=0.5115581442986308 Phases=1 yearly=res_kw_4484_pu
+
+New Load.load_p1ulv6459_2 conn=wye bus1=p1ulv6459.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.8054031246188913 kvar=0.5115581442986308 Phases=1 yearly=res_kw_4484_pu
+
+New Load.load_p1ulv6460_1 conn=wye bus1=p1ulv6460.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.4846343532018735 kvar=0.5252507363095763 Phases=1 yearly=res_kw_3572_pu
+
+New Load.load_p1ulv6460_2 conn=wye bus1=p1ulv6460.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.4846343532018735 kvar=0.5252507363095763 Phases=1 yearly=res_kw_3572_pu
+
+New Load.load_p1ulv6461_1 conn=wye bus1=p1ulv6461.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.439041274262608 kvar=1.075857901830109 Phases=1 yearly=res_kw_9707_pu
+
+New Load.load_p1ulv6461_2 conn=wye bus1=p1ulv6461.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.439041274262608 kvar=1.075857901830109 Phases=1 yearly=res_kw_9707_pu
+
+New Load.load_p1ulv6462_1 conn=wye bus1=p1ulv6462.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.4986954626265492 kvar=0.3734298992529735 Phases=1 yearly=res_kw_9025_pu
+
+New Load.load_p1ulv6462_2 conn=wye bus1=p1ulv6462.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.4986954626265492 kvar=0.3734298992529735 Phases=1 yearly=res_kw_9025_pu
+
+New Load.load_p1ulv6463_1 conn=wye bus1=p1ulv6462.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.755495880878298 kvar=0.8407875084535026 Phases=1 yearly=res_kw_8724_pu
+
+New Load.load_p1ulv6463_2 conn=wye bus1=p1ulv6462.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.755495880878298 kvar=0.8407875084535026 Phases=1 yearly=res_kw_8724_pu
+
+New Load.load_p1ulv6464_1 conn=wye bus1=p1ulv6461.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2794053962019707 kvar=0.6067858239472801 Phases=1 yearly=res_kw_13779_pu
+
+New Load.load_p1ulv6464_2 conn=wye bus1=p1ulv6461.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2794053962019707 kvar=0.6067858239472801 Phases=1 yearly=res_kw_13779_pu
+
+New Load.load_p1ulv6465_1 conn=wye bus1=p1ulv6465.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.1925828258909341 kvar=0.5767653438127134 Phases=1 yearly=res_kw_780_pu
+
+New Load.load_p1ulv6465_2 conn=wye bus1=p1ulv6465.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.1925828258909341 kvar=0.5767653438127134 Phases=1 yearly=res_kw_780_pu
+
+New Load.load_p1ulv6466_1 conn=wye bus1=p1ulv6466.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.345670577963225 kvar=0.5079726236420304 Phases=1 yearly=res_kw_8065_pu
+
+New Load.load_p1ulv6466_2 conn=wye bus1=p1ulv6466.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.345670577963225 kvar=0.5079726236420304 Phases=1 yearly=res_kw_8065_pu
+
+New Load.load_p1ulv6467_1 conn=wye bus1=p1ulv6467.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2794053962019707 kvar=0.6067858239472801 Phases=1 yearly=res_kw_13779_pu
+
+New Load.load_p1ulv6467_2 conn=wye bus1=p1ulv6467.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2794053962019707 kvar=0.6067858239472801 Phases=1 yearly=res_kw_13779_pu
+
+New Load.load_p1ulv6468_1 conn=wye bus1=p1ulv6468.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.1646524936457805 kvar=0.7474588445810649 Phases=1 yearly=res_kw_1586_pu
+
+New Load.load_p1ulv6468_2 conn=wye bus1=p1ulv6468.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.1646524936457805 kvar=0.7474588445810649 Phases=1 yearly=res_kw_1586_pu
+
+New Load.load_p1ulv6469_1 conn=wye bus1=p1ulv6469.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9595819293009002 kvar=0.7077783084721069 Phases=1 yearly=com_kw_16870_pu
+
+New Load.load_p1ulv6469_2 conn=wye bus1=p1ulv6469.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9595819293009002 kvar=0.7077783084721069 Phases=1 yearly=com_kw_16870_pu
+
+New Load.load_p1ulv6470_1 conn=wye bus1=p1ulv6470.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9595819293009002 kvar=0.7077783084721069 Phases=1 yearly=com_kw_16870_pu
+
+New Load.load_p1ulv6470_2 conn=wye bus1=p1ulv6470.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9595819293009002 kvar=0.7077783084721069 Phases=1 yearly=com_kw_16870_pu
+
+New Load.load_p1ulv6471_1 conn=wye bus1=p1ulv6471.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.1691680693246673 kvar=0.062217031369517097 Phases=1 yearly=res_kw_13853_pu
+
+New Load.load_p1ulv6471_2 conn=wye bus1=p1ulv6471.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.1691680693246673 kvar=0.062217031369517097 Phases=1 yearly=res_kw_13853_pu
+
+New Load.load_p1ulv6472_1 conn=wye bus1=p1ulv6471.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.412552490974452 kvar=0.10305966220108773 Phases=1 yearly=res_kw_910_pu
+
+New Load.load_p1ulv6472_2 conn=wye bus1=p1ulv6471.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.412552490974452 kvar=0.10305966220108773 Phases=1 yearly=res_kw_910_pu
+
+New Load.load_p1ulv6473_1 conn=wye bus1=p1ulv6473.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9595819293009002 kvar=0.7077783084721069 Phases=1 yearly=com_kw_16870_pu
+
+New Load.load_p1ulv6473_2 conn=wye bus1=p1ulv6473.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9595819293009002 kvar=0.7077783084721069 Phases=1 yearly=com_kw_16870_pu
+
+New Load.load_p1ulv6474_1 conn=wye bus1=p1ulv6474.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9595819293009002 kvar=0.7077783084721069 Phases=1 yearly=com_kw_16870_pu
+
+New Load.load_p1ulv6474_2 conn=wye bus1=p1ulv6474.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9595819293009002 kvar=0.7077783084721069 Phases=1 yearly=com_kw_16870_pu
+
+New Load.load_p1ulv6475_1 conn=wye bus1=p1ulv6475.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.9578032063318456 kvar=0.1223423608230762 Phases=1 yearly=res_kw_3437_pu
+
+New Load.load_p1ulv6475_2 conn=wye bus1=p1ulv6475.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.9578032063318456 kvar=0.1223423608230762 Phases=1 yearly=res_kw_3437_pu
+
+New Load.load_p1ulv6476_1 conn=wye bus1=p1ulv6476.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=4.037106151782111 kvar=0.1927750664075502 Phases=1 yearly=res_kw_14132_pu
+
+New Load.load_p1ulv6476_2 conn=wye bus1=p1ulv6476.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=4.037106151782111 kvar=0.1927750664075502 Phases=1 yearly=res_kw_14132_pu
+
+New Load.load_p1ulv6477_1 conn=wye bus1=p1ulv6477.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.8211770157924059 kvar=0.5355794017693809 Phases=1 yearly=res_kw_10477_pu
+
+New Load.load_p1ulv6477_2 conn=wye bus1=p1ulv6477.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.8211770157924059 kvar=0.5355794017693809 Phases=1 yearly=res_kw_10477_pu
+
+New Load.load_p1ulv6478_1 conn=wye bus1=p1ulv6476.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.412552490974452 kvar=0.10305966220108773 Phases=1 yearly=res_kw_910_pu
+
+New Load.load_p1ulv6478_2 conn=wye bus1=p1ulv6476.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.412552490974452 kvar=0.10305966220108773 Phases=1 yearly=res_kw_910_pu
+
+New Load.load_p1ulv6479_1 conn=wye bus1=p1ulv6479.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2420943668792603 kvar=0.45249773761078904 Phases=1 yearly=res_kw_2636_pu
+
+New Load.load_p1ulv6479_2 conn=wye bus1=p1ulv6479.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2420943668792603 kvar=0.45249773761078904 Phases=1 yearly=res_kw_2636_pu
+
+New Load.load_p1ulv6480_1 conn=wye bus1=p1ulv6480.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.8408769415361745 kvar=0.05938716678885563 Phases=1 yearly=res_kw_14068_pu
+
+New Load.load_p1ulv6480_2 conn=wye bus1=p1ulv6480.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.8408769415361745 kvar=0.05938716678885563 Phases=1 yearly=res_kw_14068_pu
+
+New Load.load_p1ulv6481_1 conn=wye bus1=p1ulv6481.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.8211770157924059 kvar=0.5355794017693809 Phases=1 yearly=res_kw_10477_pu
+
+New Load.load_p1ulv6481_2 conn=wye bus1=p1ulv6481.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.8211770157924059 kvar=0.5355794017693809 Phases=1 yearly=res_kw_10477_pu
+
+New Load.load_p1ulv6482_1 conn=wye bus1=p1ulv6482.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.1503388110778747 kvar=0.557404429457341 Phases=1 yearly=com_kw_29287_pu
+
+New Load.load_p1ulv6482_2 conn=wye bus1=p1ulv6482.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.1503388110778747 kvar=0.557404429457341 Phases=1 yearly=com_kw_29287_pu
+
+New Load.load_p1ulv6483_1 conn=wye bus1=p1ulv6483.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9595819293009002 kvar=0.7077783084721069 Phases=1 yearly=com_kw_16870_pu
+
+New Load.load_p1ulv6483_2 conn=wye bus1=p1ulv6483.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9595819293009002 kvar=0.7077783084721069 Phases=1 yearly=com_kw_16870_pu
+
+New Load.load_p1ulv6484_1 conn=wye bus1=p1ulv6484.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.7594698377434697 kvar=0.6203492598015409 Phases=1 yearly=res_kw_6358_pu
+
+New Load.load_p1ulv6484_2 conn=wye bus1=p1ulv6484.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.7594698377434697 kvar=0.6203492598015409 Phases=1 yearly=res_kw_6358_pu
+
+New Load.load_p1ulv6485_1 conn=wye bus1=p1ulv6487.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.829999379571088 kvar=0.36992660628085017 Phases=1 yearly=res_kw_6511_pu
+
+New Load.load_p1ulv6485_2 conn=wye bus1=p1ulv6487.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.829999379571088 kvar=0.36992660628085017 Phases=1 yearly=res_kw_6511_pu
+
+New Load.load_p1ulv6486_1 conn=wye bus1=p1ulv6487.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2420943668792603 kvar=0.45249773761078904 Phases=1 yearly=res_kw_2636_pu
+
+New Load.load_p1ulv6486_2 conn=wye bus1=p1ulv6487.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.2420943668792603 kvar=0.45249773761078904 Phases=1 yearly=res_kw_2636_pu
+
+New Load.load_p1ulv6487_1 conn=wye bus1=p1ulv6487.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.1691680693246673 kvar=0.062217031369517097 Phases=1 yearly=res_kw_13853_pu
+
+New Load.load_p1ulv6487_2 conn=wye bus1=p1ulv6487.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.1691680693246673 kvar=0.062217031369517097 Phases=1 yearly=res_kw_13853_pu
+
+New Load.load_p1ulv6488_1 conn=wye bus1=p1ulv6488.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9595819293009002 kvar=0.7077783084721069 Phases=1 yearly=com_kw_16870_pu
+
+New Load.load_p1ulv6488_2 conn=wye bus1=p1ulv6488.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9595819293009002 kvar=0.7077783084721069 Phases=1 yearly=com_kw_16870_pu
+
+New Load.load_p1ulv6489_1 conn=wye bus1=p1ulv6489.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9595819293009002 kvar=0.7077783084721069 Phases=1 yearly=com_kw_16870_pu
+
+New Load.load_p1ulv6489_2 conn=wye bus1=p1ulv6489.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9595819293009002 kvar=0.7077783084721069 Phases=1 yearly=com_kw_16870_pu
+
+New Load.load_p1ulv6490_1 conn=wye bus1=p1ulv6490.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.9578032063318456 kvar=0.1223423608230762 Phases=1 yearly=res_kw_3437_pu
+
+New Load.load_p1ulv6490_2 conn=wye bus1=p1ulv6490.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.9578032063318456 kvar=0.1223423608230762 Phases=1 yearly=res_kw_3437_pu
+
+New Load.load_p1ulv6491_1 conn=wye bus1=p1ulv6491.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9595819293009002 kvar=0.7077783084721069 Phases=1 yearly=com_kw_16870_pu
+
+New Load.load_p1ulv6491_2 conn=wye bus1=p1ulv6491.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9595819293009002 kvar=0.7077783084721069 Phases=1 yearly=com_kw_16870_pu
+
+New Load.load_p1ulv6492_1 conn=wye bus1=p1ulv6492.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=9.790455227052217 kvar=1.5625421001843236 Phases=1 yearly=res_kw_8832_pu
+
+New Load.load_p1ulv6492_2 conn=wye bus1=p1ulv6492.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=9.790455227052217 kvar=1.5625421001843236 Phases=1 yearly=res_kw_8832_pu
+
+New Load.load_p1ulv6493_1 conn=wye bus1=p1ulv6490.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9595819293009002 kvar=0.7077783084721069 Phases=1 yearly=com_kw_16870_pu
+
+New Load.load_p1ulv6493_2 conn=wye bus1=p1ulv6490.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9595819293009002 kvar=0.7077783084721069 Phases=1 yearly=com_kw_16870_pu
+
+New Load.load_p1ulv6494_1 conn=wye bus1=p1ulv6494.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=8.962090596626673 kvar=2.1858695918566866 Phases=1 yearly=res_kw_1399_pu
+
+New Load.load_p1ulv6494_2 conn=wye bus1=p1ulv6494.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=8.962090596626673 kvar=2.1858695918566866 Phases=1 yearly=res_kw_1399_pu
+
+New Load.load_p1ulv6495_1 conn=wye bus1=p1ulv6494.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.446178368458641 kvar=0.4183543859382032 Phases=1 yearly=res_kw_5365_pu
+
+New Load.load_p1ulv6495_2 conn=wye bus1=p1ulv6494.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.446178368458641 kvar=0.4183543859382032 Phases=1 yearly=res_kw_5365_pu
+
+New Load.load_p1ulv6496_1 conn=wye bus1=p1ulv6496.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9692177523483556 kvar=1.3796784526369725 Phases=1 yearly=res_kw_1058_pu
+
+New Load.load_p1ulv6496_2 conn=wye bus1=p1ulv6496.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9692177523483556 kvar=1.3796784526369725 Phases=1 yearly=res_kw_1058_pu
+
+New Load.load_p1ulv6497_1 conn=wye bus1=p1ulv6497.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.1739518396425814 kvar=0.4593424904211718 Phases=1 yearly=res_kw_13530_pu
+
+New Load.load_p1ulv6497_2 conn=wye bus1=p1ulv6497.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.1739518396425814 kvar=0.4593424904211718 Phases=1 yearly=res_kw_13530_pu
+
+New Load.load_p1ulv6498 conn=wye bus1=p1ulv6498.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=36.378706639681546 kvar=3.6297184058429384 Phases=3 yearly=com_kw_29077_pu
+
+New Load.load_p1ulv6508 conn=wye bus1=p1ulv6508.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=30.93980009731931 kvar=3.5301715941144396 Phases=3 yearly=com_kw_39458_pu
+
+New Load.load_p1ulv8128 conn=wye bus1=p1ulv8128.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=80.67988169314172 kvar=22.276568377231285 Phases=3 yearly=com_kw_19410_pu
+
+New Load.load_p1ulv8129 conn=wye bus1=p1ulv8129.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=96.16553793553437 kvar=28.877393279244323 Phases=3 yearly=com_kw_33972_pu
+
+New Load.load_p1ulv8152 conn=wye bus1=p1ulv8152.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=34.78227909723068 kvar=10.20175447969158 Phases=3 yearly=com_kw_2067_pu
+
+New Load.load_p1ulv8159_1 conn=wye bus1=p1ulv8159.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=4.405431878625341 kvar=1.3338844797035425 Phases=1 yearly=com_kw_19714_pu
+
+New Load.load_p1ulv8159_2 conn=wye bus1=p1ulv8159.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=4.405431878625341 kvar=1.3338844797035425 Phases=1 yearly=com_kw_19714_pu
+
+New Load.load_p1ulv8160 conn=wye bus1=p1ulv8160.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=47.67765825311247 kvar=14.167681162683028 Phases=3 yearly=com_kw_1642_pu
+
+New Load.load_p1ulv8165 conn=wye bus1=p1ulv8165.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=60.34174932851919 kvar=16.732462209071794 Phases=3 yearly=com_kw_34058_pu
+
+New Load.load_p1ulv8167 conn=wye bus1=p1ulv8167.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=96.16553793553437 kvar=28.877393279244323 Phases=3 yearly=com_kw_33972_pu
+
+New Load.load_p1ulv8168_1 conn=wye bus1=p1ulv8168.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=4.746238988679234 kvar=0.8164701125186392 Phases=1 yearly=com_kw_39239_pu
+
+New Load.load_p1ulv8168_2 conn=wye bus1=p1ulv8168.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=4.746238988679234 kvar=0.8164701125186392 Phases=1 yearly=com_kw_39239_pu
+
+New Load.load_p1ulv8170 conn=wye bus1=p1ulv8170.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=50.81938251831325 kvar=11.944997766493222 Phases=3 yearly=com_kw_32011_pu
+
+New Load.load_p1ulv8171_1 conn=wye bus1=p1ulv8171.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9255089576971947 kvar=0.834039672814311 Phases=1 yearly=com_kw_17905_pu
+
+New Load.load_p1ulv8171_2 conn=wye bus1=p1ulv8171.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.9255089576971947 kvar=0.834039672814311 Phases=1 yearly=com_kw_17905_pu
+
+New Load.load_p1ulv8172_1 conn=wye bus1=p1ulv8172.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.9798119621299253 kvar=0.5027987734215154 Phases=1 yearly=com_kw_1644_pu
+
+New Load.load_p1ulv8172_2 conn=wye bus1=p1ulv8172.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.9798119621299253 kvar=0.5027987734215154 Phases=1 yearly=com_kw_1644_pu
+
+New Load.load_p1ulv8173 conn=wye bus1=p1ulv8173.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=33.79105395425627 kvar=3.820017187721792 Phases=3 yearly=com_kw_16627_pu
+
+New Load.load_p1ulv8175_1 conn=wye bus1=p1ulv8175.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=7.297578650835313 kvar=1.6575986767012092 Phases=1 yearly=com_kw_41337_pu
+
+New Load.load_p1ulv8175_2 conn=wye bus1=p1ulv8175.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=7.297578650835313 kvar=1.6575986767012092 Phases=1 yearly=com_kw_41337_pu
+
+New Load.load_p1ulv8176 conn=wye bus1=p1ulv8176.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=45.27174475267844 kvar=10.391980518482308 Phases=3 yearly=com_kw_2552_pu
+
+New Load.load_p1ulv8177 conn=wye bus1=p1ulv8177.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=23.804031835798767 kvar=5.486761925529523 Phases=3 yearly=com_kw_1636_pu
+
+New Load.load_p1ulv8178_1 conn=wye bus1=p1ulv8178.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=6.027963131929785 kvar=1.7783903541952457 Phases=1 yearly=com_kw_20964_pu
+
+New Load.load_p1ulv8178_2 conn=wye bus1=p1ulv8178.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=6.027963131929785 kvar=1.7783903541952457 Phases=1 yearly=com_kw_20964_pu
+
+New Load.load_p1ulv8181_1 conn=wye bus1=p1ulv8181.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=6.591222943078251 kvar=1.4878257074675845 Phases=1 yearly=com_kw_31492_pu
+
+New Load.load_p1ulv8181_2 conn=wye bus1=p1ulv8181.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=6.591222943078251 kvar=1.4878257074675845 Phases=1 yearly=com_kw_31492_pu
+
+New Load.load_p1ulv8182_1 conn=wye bus1=p1ulv8182.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=9.180198980170905 kvar=0.6831970004470743 Phases=1 yearly=com_kw_35571_pu
+
+New Load.load_p1ulv8182_2 conn=wye bus1=p1ulv8182.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=9.180198980170905 kvar=0.6831970004470743 Phases=1 yearly=com_kw_35571_pu
+
+New Load.load_p1ulv8183 conn=wye bus1=p1ulv8183.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=21.61617442265993 kvar=5.908030219151208 Phases=3 yearly=com_kw_34448_pu
+
+New Load.load_p1ulv8184 conn=wye bus1=p1ulv8184.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=39.06674527847702 kvar=11.216969341070426 Phases=3 yearly=com_kw_39599_pu
+
+New Load.load_p1ulv8185_1 conn=wye bus1=p1ulv8185.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=6.027963131929785 kvar=1.7783903541952457 Phases=1 yearly=com_kw_20964_pu
+
+New Load.load_p1ulv8185_2 conn=wye bus1=p1ulv8185.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=6.027963131929785 kvar=1.7783903541952457 Phases=1 yearly=com_kw_20964_pu
+
+New Load.load_p1ulv8186_1 conn=wye bus1=p1ulv8186.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=8.39434443901268 kvar=0.8888386362872437 Phases=1 yearly=com_kw_2461_pu
+
+New Load.load_p1ulv8186_2 conn=wye bus1=p1ulv8186.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=8.39434443901268 kvar=0.8888386362872437 Phases=1 yearly=com_kw_2461_pu
+
+New Load.load_p1ulv8187_1 conn=wye bus1=p1ulv8187.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.3820988440461703 kvar=0.7086698265294717 Phases=1 yearly=com_kw_20900_pu
+
+New Load.load_p1ulv8187_2 conn=wye bus1=p1ulv8187.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.3820988440461703 kvar=0.7086698265294717 Phases=1 yearly=com_kw_20900_pu
+
+New Load.load_p1ulv8188_1 conn=wye bus1=p1ulv8188.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=8.090645074970702 kvar=1.9164851991815273 Phases=1 yearly=com_kw_1815_pu
+
+New Load.load_p1ulv8188_2 conn=wye bus1=p1ulv8188.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=8.090645074970702 kvar=1.9164851991815273 Phases=1 yearly=com_kw_1815_pu
+
+New Load.load_p1ulv8189_1 conn=wye bus1=p1ulv8189.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.296157802972863 kvar=0.6631336305470688 Phases=1 yearly=com_kw_31818_pu
+
+New Load.load_p1ulv8189_2 conn=wye bus1=p1ulv8189.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.296157802972863 kvar=0.6631336305470688 Phases=1 yearly=com_kw_31818_pu
+
+New Load.load_p1ulv8190_1 conn=wye bus1=p1ulv8190.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=7.73568237498061 kvar=1.7268727039286935 Phases=1 yearly=com_kw_1056_pu
+
+New Load.load_p1ulv8190_2 conn=wye bus1=p1ulv8190.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=7.73568237498061 kvar=1.7268727039286935 Phases=1 yearly=com_kw_1056_pu
+
+New Load.load_p1umv17 conn=wye bus1=p1umv17.1.2.3 kV=12.47 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=962.3676955873133 kvar=282.6506197466217 Phases=3 yearly=com_kw_33769_pu
+
+New Load.load_p1ulv8191 conn=wye bus1=p1ulv8191.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=128.25683617565952 kvar=34.52586399247115 Phases=3 yearly=com_kw_17865_pu
+
+New Load.load_p1ulv8192_1 conn=wye bus1=p1ulv8192.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=10.11865355387333 kvar=2.5913728761895585 Phases=1 yearly=com_kw_33679_pu
+
+New Load.load_p1ulv8192_2 conn=wye bus1=p1ulv8192.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=10.11865355387333 kvar=2.5913728761895585 Phases=1 yearly=com_kw_33679_pu
+
+New Load.load_p1ulv8193 conn=wye bus1=p1ulv8193.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=96.54880341032582 kvar=28.160037626495747 Phases=3 yearly=com_kw_19696_pu
+
+New Load.load_p1ulv8194 conn=wye bus1=p1ulv8194.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=130.4254681732365 kvar=40.57031193933139 Phases=3 yearly=com_kw_1976_pu
+
+New Load.load_p1ulv8195 conn=wye bus1=p1ulv8195.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=360.1244065013354 kvar=30.49562441987416 Phases=3 yearly=com_kw_33865_pu
+
+New Load.load_p1umv18 conn=wye bus1=p1umv18.1.2.3 kV=12.47 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1318.012564257888 kvar=392.5622285221505 Phases=3 yearly=com_kw_2618_pu
+
+New Load.load_p1ulv8196 conn=wye bus1=p1ulv8196.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=64.52903368427206 kvar=15.663027970847187 Phases=3 yearly=com_kw_19485_pu
+
+New Load.load_p1ulv8197_1 conn=wye bus1=p1ulv8197.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=4.656228299914427 kvar=1.2241845593889804 Phases=1 yearly=com_kw_39432_pu
+
+New Load.load_p1ulv8197_2 conn=wye bus1=p1ulv8197.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=4.656228299914427 kvar=1.2241845593889804 Phases=1 yearly=com_kw_39432_pu
+
+New Load.load_p1ulv8198 conn=wye bus1=p1ulv8198.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=75.0626532242375 kvar=22.019960884723165 Phases=3 yearly=com_kw_33982_pu
+
+New Load.load_p1ulv8199 conn=wye bus1=p1ulv8199.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=26.219787349624877 kvar=5.623080136280366 Phases=3 yearly=com_kw_18227_pu
+
+New Load.load_p1ulv8200 conn=wye bus1=p1ulv8200.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=33.2421409333954 kvar=8.855104363975235 Phases=3 yearly=com_kw_1368_pu
+
+New Load.load_p1ulv8201_1 conn=wye bus1=p1ulv8201.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.3392757818958874 kvar=0.6118883273878741 Phases=1 yearly=com_kw_8566_pu
+
+New Load.load_p1ulv8201_2 conn=wye bus1=p1ulv8201.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.3392757818958874 kvar=0.6118883273878741 Phases=1 yearly=com_kw_8566_pu
+
+New Load.load_p1ulv8202 conn=wye bus1=p1ulv8202.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=82.43412506502217 kvar=10.300448230086117 Phases=3 yearly=com_kw_22644_pu
+
+New Load.load_p1ulv8203 conn=wye bus1=p1ulv8203.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=21.61617442265993 kvar=5.908030219151208 Phases=3 yearly=com_kw_34448_pu
+
+New Load.load_p1ulv8204 conn=wye bus1=p1ulv8204.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=21.572017642019762 kvar=4.751809652367801 Phases=3 yearly=com_kw_39753_pu
+
+New Load.load_p1ulv8205_1 conn=wye bus1=p1ulv8205.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=10.11865355387333 kvar=2.5913728761895585 Phases=1 yearly=com_kw_33679_pu
+
+New Load.load_p1ulv8205_2 conn=wye bus1=p1ulv8205.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=10.11865355387333 kvar=2.5913728761895585 Phases=1 yearly=com_kw_33679_pu
+
+New Load.load_p1ulv8206_1 conn=wye bus1=p1ulv8206.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=4.5354142932577535 kvar=1.067990292328271 Phases=1 yearly=com_kw_39957_pu
+
+New Load.load_p1ulv8206_2 conn=wye bus1=p1ulv8206.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=4.5354142932577535 kvar=1.067990292328271 Phases=1 yearly=com_kw_39957_pu
+
+New Load.load_p1ulv8207_1 conn=wye bus1=p1ulv8207.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.184656462668196 kvar=0.925091584716508 Phases=1 yearly=com_kw_17401_pu
+
+New Load.load_p1ulv8207_2 conn=wye bus1=p1ulv8207.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.184656462668196 kvar=0.925091584716508 Phases=1 yearly=com_kw_17401_pu
+
+New Load.load_p1ulv8208_1 conn=wye bus1=p1ulv8208.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.7752878293597518 kvar=0.43461522195200025 Phases=1 yearly=com_kw_41505_pu
+
+New Load.load_p1ulv8208_2 conn=wye bus1=p1ulv8208.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.7752878293597518 kvar=0.43461522195200025 Phases=1 yearly=com_kw_41505_pu
+
+New Load.load_p1ulv8209 conn=wye bus1=p1ulv8209.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=67.80064167483468 kvar=18.241904517691587 Phases=3 yearly=com_kw_16794_pu
+
+New Load.load_p1ulv8210 conn=wye bus1=p1ulv8210.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=41.83776319938465 kvar=4.727529204533733 Phases=3 yearly=com_kw_22719_pu
+
+New Load.load_p1ulv8211 conn=wye bus1=p1ulv8211.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=147.31906926618672 kvar=13.69172559421821 Phases=3 yearly=com_kw_39523_pu
+
+New Load.load_p1ulv8212 conn=wye bus1=p1ulv8212.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=43.90597814460989 kvar=5.587348334226627 Phases=3 yearly=com_kw_20941_pu
+
+New Load.load_p1ulv8213_1 conn=wye bus1=p1ulv8213.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=8.191866760853218 kvar=2.414755110407393 Phases=1 yearly=com_kw_39453_pu
+
+New Load.load_p1ulv8213_2 conn=wye bus1=p1ulv8213.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=8.191866760853218 kvar=2.414755110407393 Phases=1 yearly=com_kw_39453_pu
+
+New Load.load_p1umv19 conn=wye bus1=p1umv19.1.2.3 kV=12.47 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1318.012564257888 kvar=392.5622285221505 Phases=3 yearly=com_kw_2618_pu
+
+New Load.load_p1ulv8218 conn=wye bus1=p1ulv8218.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=167.68627347981786 kvar=49.2920140704821 Phases=3 yearly=com_kw_29570_pu
+
+New Load.load_p1ulv8219 conn=wye bus1=p1ulv8219.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=76.10958270657422 kvar=7.249939893847644 Phases=3 yearly=com_kw_39683_pu
+
+New Load.load_p1ulv8220 conn=wye bus1=p1ulv8220.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=58.729336386951736 kvar=5.721538356296935 Phases=3 yearly=com_kw_1341_pu
+
+New Load.load_p1umv20 conn=wye bus1=p1umv20.1.2.3 kV=12.47 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=933.7049083527229 kvar=247.37945438701533 Phases=3 yearly=com_kw_33115_pu
+
+New Load.load_p1ulv8221 conn=wye bus1=p1ulv8221.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=85.40012049513633 kvar=24.746762488350527 Phases=3 yearly=com_kw_19813_pu
+
+New Load.load_p1ulv8222 conn=wye bus1=p1ulv8222.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=106.75727742492256 kvar=32.635168577908054 Phases=3 yearly=com_kw_22707_pu
+
+New Load.load_p1ulv8223 conn=wye bus1=p1ulv8223.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=175.53378712106513 kvar=49.87133334623261 Phases=3 yearly=com_kw_16642_pu
+
+New Load.load_p1ulv8224 conn=wye bus1=p1ulv8224.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=45.27174475267844 kvar=10.391980518482308 Phases=3 yearly=com_kw_2552_pu
+
+New Load.load_p1ulv8225 conn=wye bus1=p1ulv8225.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=94.62171455890208 kvar=28.772903194925178 Phases=3 yearly=com_kw_31471_pu
+
+New Load.load_p1ulv8226_1 conn=wye bus1=p1ulv8226.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.6109170095112413 kvar=0.44896943583442994 Phases=1 yearly=com_kw_39818_pu
+
+New Load.load_p1ulv8226_2 conn=wye bus1=p1ulv8226.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.6109170095112413 kvar=0.44896943583442994 Phases=1 yearly=com_kw_39818_pu
+
+New Load.load_p1ulv8227_1 conn=wye bus1=p1ulv8227.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.5661622661215047 kvar=0.23197024799698976 Phases=1 yearly=com_kw_29427_pu
+
+New Load.load_p1ulv8227_2 conn=wye bus1=p1ulv8227.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.5661622661215047 kvar=0.23197024799698976 Phases=1 yearly=com_kw_29427_pu
+
+New Load.load_p1ulv8228_1 conn=wye bus1=p1ulv8228.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=4.349556446348976 kvar=0.5358757349694342 Phases=1 yearly=com_kw_41596_pu
+
+New Load.load_p1ulv8228_2 conn=wye bus1=p1ulv8228.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=4.349556446348976 kvar=0.5358757349694342 Phases=1 yearly=com_kw_41596_pu
+
+New Load.load_p1ulv8229 conn=wye bus1=p1ulv8229.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=44.199761509540615 kvar=9.370652691488939 Phases=3 yearly=com_kw_2281_pu
+
+New Load.load_p1ulv8230 conn=wye bus1=p1ulv8230.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=55.50702696826117 kvar=14.839434632265856 Phases=3 yearly=com_kw_2659_pu
+
+New Load.load_p1ulv8231 conn=wye bus1=p1ulv8231.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=38.975514026469405 kvar=10.728692218263143 Phases=3 yearly=com_kw_19472_pu
+
+New Load.load_p1ulv8232 conn=wye bus1=p1ulv8232.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=54.16207859879313 kvar=13.491333204426414 Phases=3 yearly=com_kw_16526_pu
+
+New Load.load_p1ulv8233_1 conn=wye bus1=p1ulv8233.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=6.2643287419117515 kvar=1.7743768162594873 Phases=1 yearly=com_kw_1311_pu
+
+New Load.load_p1ulv8233_2 conn=wye bus1=p1ulv8233.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=6.2643287419117515 kvar=1.7743768162594873 Phases=1 yearly=com_kw_1311_pu
+
+New Load.load_p1ulv8234_1 conn=wye bus1=p1ulv8234.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.3605779478320574 kvar=0.6340828213642447 Phases=1 yearly=com_kw_2027_pu
+
+New Load.load_p1ulv8234_2 conn=wye bus1=p1ulv8234.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.3605779478320574 kvar=0.6340828213642447 Phases=1 yearly=com_kw_2027_pu
+
+New Load.load_p1ulv8235_1 conn=wye bus1=p1ulv8235.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.3392757818958874 kvar=0.6118883273878741 Phases=1 yearly=com_kw_8566_pu
+
+New Load.load_p1ulv8235_2 conn=wye bus1=p1ulv8235.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.3392757818958874 kvar=0.6118883273878741 Phases=1 yearly=com_kw_8566_pu
+
+New Load.load_p1ulv8236_1 conn=wye bus1=p1ulv8236.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.134311291936379 kvar=0.10428907308057167 Phases=1 yearly=com_kw_32198_pu
+
+New Load.load_p1ulv8236_2 conn=wye bus1=p1ulv8236.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.134311291936379 kvar=0.10428907308057167 Phases=1 yearly=com_kw_32198_pu
+
+New Load.load_p1ulv8237 conn=wye bus1=p1ulv8237.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=39.3569759657245 kvar=11.391281033308054 Phases=3 yearly=com_kw_21103_pu
+
+New Load.load_p1ulv8238_1 conn=wye bus1=p1ulv8238.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.9306375953453458 kvar=0.49862614311838 Phases=1 yearly=com_kw_41295_pu
+
+New Load.load_p1ulv8238_2 conn=wye bus1=p1ulv8238.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=1.9306375953453458 kvar=0.49862614311838 Phases=1 yearly=com_kw_41295_pu
+
+New Load.load_p1ulv8239 conn=wye bus1=p1ulv8239.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=22.957273202758397 kvar=5.186916539116947 Phases=3 yearly=com_kw_22641_pu
+
+New Load.load_p1ulv8240_1 conn=wye bus1=p1ulv8240.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.5890736295290946 kvar=0.7218290604749669 Phases=1 yearly=com_kw_29330_pu
+
+New Load.load_p1ulv8240_2 conn=wye bus1=p1ulv8240.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.5890736295290946 kvar=0.7218290604749669 Phases=1 yearly=com_kw_29330_pu
+
+New Load.load_p1ulv8241_1 conn=wye bus1=p1ulv8241.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.5983732684499077 kvar=1.1265782397745072 Phases=1 yearly=com_kw_2697_pu
+
+New Load.load_p1ulv8241_2 conn=wye bus1=p1ulv8241.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.5983732684499077 kvar=1.1265782397745072 Phases=1 yearly=com_kw_2697_pu
+
+New Load.load_p1ulv8242_1 conn=wye bus1=p1ulv8242.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.1528430782919132 kvar=0.8994615703839655 Phases=1 yearly=com_kw_2606_pu
+
+New Load.load_p1ulv8242_2 conn=wye bus1=p1ulv8242.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.1528430782919132 kvar=0.8994615703839655 Phases=1 yearly=com_kw_2606_pu
+
+New Load.load_p1ulv8243 conn=wye bus1=p1ulv8243.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=65.5970598561173 kvar=7.7168861998178295 Phases=3 yearly=com_kw_35543_pu
+
+New Load.load_p1ulv8244 conn=wye bus1=p1ulv8244.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=21.61617442265993 kvar=5.908030219151208 Phases=3 yearly=com_kw_34448_pu
+
+New Load.load_p1ulv8245 conn=wye bus1=p1ulv8245.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=52.85026641173881 kvar=13.37667124529687 Phases=3 yearly=com_kw_1298_pu
+
+New Load.load_p1ulv8246 conn=wye bus1=p1ulv8246.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=34.91985045137524 kvar=9.999417250478574 Phases=3 yearly=com_kw_17165_pu
+
+New Load.load_p1ulv8247 conn=wye bus1=p1ulv8247.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=21.61617442265993 kvar=5.908030219151208 Phases=3 yearly=com_kw_34448_pu
+
+New Load.load_p1ulv8248 conn=wye bus1=p1ulv8248.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=27.892068511172607 kvar=7.513561453716946 Phases=3 yearly=com_kw_33694_pu
+
+New Load.load_p1ulv8249 conn=wye bus1=p1ulv8249.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=80.28586701233839 kvar=22.806540825069813 Phases=3 yearly=com_kw_15906_pu
+
+New Load.load_p1ulv8250 conn=wye bus1=p1ulv8250.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=30.467707540363815 kvar=7.951952628165202 Phases=3 yearly=com_kw_2225_pu
+
+New Load.load_p1ulv8251_1 conn=wye bus1=p1ulv8251.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=8.568973433235794 kvar=2.5623093882246306 Phases=1 yearly=com_kw_15937_pu
+
+New Load.load_p1ulv8251_2 conn=wye bus1=p1ulv8251.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=8.568973433235794 kvar=2.5623093882246306 Phases=1 yearly=com_kw_15937_pu
+
+New Load.load_p1ulv8252_1 conn=wye bus1=p1ulv8252.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.453917299630524 kvar=0.6908952095138867 Phases=1 yearly=com_kw_1363_pu
+
+New Load.load_p1ulv8252_2 conn=wye bus1=p1ulv8252.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=2.453917299630524 kvar=0.6908952095138867 Phases=1 yearly=com_kw_1363_pu
+
+New Load.load_p1ulv8548_1 conn=wye bus1=p1ulv8548.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=6.3825853228588 kvar=1.757226264321247 Phases=1 yearly=com_kw_1622_pu
+
+New Load.load_p1ulv8548_2 conn=wye bus1=p1ulv8548.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=6.3825853228588 kvar=1.757226264321247 Phases=1 yearly=com_kw_1622_pu
+
+New Load.load_p1ulv8549_1 conn=wye bus1=p1ulv8549.1 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.647268806577357 kvar=1.1791918532076022 Phases=1 yearly=com_kw_1490_pu
+
+New Load.load_p1ulv8549_2 conn=wye bus1=p1ulv8549.2 kV=0.12 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=3.647268806577357 kvar=1.1791918532076022 Phases=1 yearly=com_kw_1490_pu
+
+New Load.load_p1ulv8629 conn=wye bus1=p1ulv8629.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=21.848641690437518 kvar=5.689618229571659 Phases=3 yearly=com_kw_35504_pu
+
+New Load.load_p1ulv8630 conn=wye bus1=p1ulv8630.1.2.3 kV=0.48 Vminpu=0.8 Vmaxpu=1.2 model=1 kW=21.52892873550447 kvar=5.725126817748515 Phases=3 yearly=com_kw_41314_pu
+

@@ -1,0 +1,45 @@
+\section{Importing a Network}\label{sec:import}
+\subsection{What the Model Needs}
+\begin{itemize}[leftmargin=1.5em]
+\item An OpenDSS model folder with a master file that compiles on its own.
+\item Loads with yearly or daily load shapes, or a CSV file of profiles.
+\item Service transformers with a winding at or below 1~kV.
+\item Substation transformers with a winding at or above 25~kV and another between 1 and 35~kV.
+\item For restoration: normally open tie switches, written as \texttt{New Line.<name> ... switch=yes enabled=no}.
+\item For the map: bus coordinates in \texttt{Buscoords.dss} or \texttt{Buscoords.csv}.
+\end{itemize}
+
+\subsection{Steps}
+\begin{enumerate}[leftmargin=1.8em]
+\item Open \ui{Start > Case and network} and click \ui{Import a network} (Figure~\ref{fig:import}).
+\item Enter a case name, the model folder (\ui{Browse}) and the master file.
+\item Choose the profile source. \ui{OpenDSS load shapes} reads the yearly, or else daily, load shape of each load. \ui{CSV file} reads a file whose first row holds load names or load-shape names and whose rows are time steps, with values that multiply the load kW.
+\item Give the time step of the profiles (15, 30 or 60 minutes) and the year.
+\item Choose how residential customers are recognized: automatic, all loads below 1~kV, or by the word \texttt{res} in the name.
+\item Click \ui{Import}. The new case appears in the case list and in the sidebar selector.
+\end{enumerate}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.75\textwidth,height=0.72\textheight,keepaspectratio]{04_import.png}
+\caption{Import panel.}\label{fig:import}
+\end{figure}
+
+\subsection{What the Import Derives}
+\begin{itemize}[leftmargin=1.5em]
+\item \textbf{Customers.} One customer per enabled load. Loads on the same bus with the same profile, whose names differ only by a trailing \texttt{\_1} or \texttt{\_2} (the two halves of a split-phase home), form one customer.
+\item \textbf{Profiles.} Converted to 15-minute steps over 365 days. Hourly or half-hourly values are repeated. Finer values are averaged. Shorter shapes, such as daily ones, are repeated. A load shape with \texttt{useactual=yes} keeps its kW values.
+\item \textbf{Service transformer of each customer.} The low-voltage network of each service transformer is traced from its secondary terminal without crossing the primary side of another transformer.
+\item \textbf{Feeder groups.} Each customer belongs to the substation transformer whose medium-voltage network reaches its service transformer.
+\item \textbf{Outages.} One option per substation transformer. It opens every line at the transformer's medium-voltage terminal. The transformer stays in the model, so no bus is left without a connection.
+\item \textbf{Hosting limits} for the default unit (Section~\ref{sec:m-host}).
+\end{itemize}
+
+\textit{Check.} Importing the built-in model from its OpenDSS files gives 8,896 customers, 7,338 residential customers and 1,873 service transformers, the same as the built-in case. With the outage of the hs1 transformer and coordinated support, the restoration runs through the same four ties.
+
+\subsection{Limits of Imported Cases}
+\begin{itemize}[leftmargin=1.5em]
+\item Customers are grouped by substation transformer, not by feeder head. Fleet shares then apply per substation.
+\item The stored fleets, the December SOC spread and the bottleneck preset belong to the built-in case.
+\item Time is read in standard time without daylight saving.
+\end{itemize}
+\clearpage

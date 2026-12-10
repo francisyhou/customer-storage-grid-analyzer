@@ -1,0 +1,86 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: macos-15
+            label: mac-arm64
+          - os: windows-latest
+            label: windows-x64
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    env:
+      DPA_DATA_DIR: ${{ github.workspace }}/ci_data
+      DPA_PORT: '8791'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt pyinstaller==6.22.3
+      - name: Build
+        run: pyinstaller packaging/csga.spec --noconfirm
+      - name: Smoke test of the packaged app (macOS)
+        if: runner.os == 'macOS'
+        run: |
+          "dist/Customer Storage Grid Analyzer.app/Contents/MacOS/CustomerStorageGridAnalyzer" --server &
+          python tests/smoke_api.py 8791
+      - name: Smoke test of the packaged app (Windows)
+        if: runner.os == 'Windows'
+        shell: bash
+        run: |
+          dist/CustomerStorageGridAnalyzer/CustomerStorageGridAnalyzer.exe --server &
+          python tests/smoke_api.py 8791
+      - name: Package (macOS)
+        if: runner.os == 'macOS'
+        run: |
+          VER=$(python -c "import sys; sys.path.insert(0,'.'); from dpa import paths; print(paths.VERSION)")
+          mkdir -p out dmg && cp -R "dist/Customer Storage Grid Analyzer.app" dmg/ && ln -s /Applications dmg/Applications
+          hdiutil create -volname "Customer Storage Grid Analyzer" -srcfolder dmg -ov -format UDZO "out/CustomerStorageGridAnalyzer-${VER}-${{ matrix.label }}.dmg"
+      - name: Package (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $ver = python -c "import sys; sys.path.insert(0,'.'); from dpa import paths; print(paths.VERSION)"
+          New-Item -ItemType Directory -Force out | Out-Null
+          Compress-Archive -Path dist/CustomerStorageGridAnalyzer -DestinationPath "out/CustomerStorageGridAnalyzer-$ver-${{ matrix.label }}.zip"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CustomerStorageGridAnalyzer-${{ matrix.label }}
+          path: out/*
+          retention-days: 30
+
+  release:
+    # every successful build of main publishes (or updates) the release named after dpa/paths.py VERSION
+    needs: build
+    if: github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - id: ver
+        run: echo "v=$(python3 -c "import sys; sys.path.insert(0,'.'); from dpa import paths; print(paths.VERSION)")" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          path: out
+          merge-multiple: true
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.ver.outputs.v }}
+          target_commitish: ${{ github.sha }}
+          name: Customer Storage Grid Analyzer ${{ steps.ver.outputs.v }}
+          body: Installers for macOS (Apple silicon) and Windows. The user manual is in the app under Help > User manual. Free for noncommercial use (PolyForm Strict 1.0.0).
+          files: out/*

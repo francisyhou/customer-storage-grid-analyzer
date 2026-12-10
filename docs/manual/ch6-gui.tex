@@ -1,0 +1,124 @@
+\section{The Interface}\label{sec:gui}
+\subsection{Window Layout}
+The window has five regions (Figure~\ref{fig:window}).
+\begin{enumerate}[leftmargin=1.8em]
+\item \textbf{Header}: the program logo, the name \DPA, the subtitle and the version line. A thin accent line marks the top edge of the window.
+\item \textbf{Menus} (top bar): \ui{Start} (\ui{Case and network}, \ui{Saved results}), \ui{Analyses} (the four analyses) and \ui{Help} (\ui{User manual}, \ui{About}). The name of the open page is shown on the right (Figure~\ref{fig:menu}).
+\item \textbf{Sidebar}: the sections \ui{CASE} and \ui{STORAGE UNIT}, and the copyright notice. Every analysis uses these settings.
+\item \textbf{Main area}: the page, with an input form on the left and the results on the right.
+\item \textbf{Status bar} (bottom): the state of the program and the progress of a running job with a \ui{Cancel} button, the case with its numbers of customers and feeders, and the program name with its version.
+\end{enumerate}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.55\textwidth,height=0.72\textheight,keepaspectratio]{21_menu.png}
+\caption{The \ui{Analyses} menu.}\label{fig:menu}
+\end{figure}
+
+\subsection{Sidebar}
+\subsubsection{Case}
+The selector lists the built-in case and every imported case. Selecting a case prepares it on first use and loads its settings into every page.
+\subsubsection{Storage Unit}
+Seven parameters define the unit (Table~\ref{tab:unit}). The note below them gives the two derived powers, the sustained discharge power $p_{4h}$ and the recharge power $p_{ch}$ (Section~\ref{sec:m-unit}). \ui{Reset unit to defaults} restores the values of the table.
+\begin{table}[H]
+\centering
+\caption{Storage unit parameters.}\label{tab:unit}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Field & Symbol & Default & Meaning \\
+\midrule
+Energy & $E$ & 79.8~kWh & nameplate energy \\
+Inverter & $p_{\rm inv}$ & 24~kW & largest charge or discharge power \\
+Efficiency & $\eta$ & 0.96 & one-way efficiency \\
+Upper SOC & $s_{\max}$ & 0.95 & highest state of charge in use \\
+Backup reserve & $s_{\rm bk}$ & 0.20 & grid service stops at this state of charge \\
+Discharge block & $h$ & 4~h & duration of the qualified discharge block \\
+Recharge & $h_c$ & 6~h & time to recharge from $s_{\rm bk}$ to $s_{\max}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Case and Network}
+The page opens with the four analyses, the case list and the case summary (Figure~\ref{fig:case}). The summary gives the counts of the case and a feeder table. The map draws every line from the bus coordinates of the model (Figure~\ref{fig:casemap}). Grey lines are closed. Yellow dotted lines are normally open ties. Customers are coloured by feeder. The camera icon of every chart saves it as a PNG file.
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{02_case_page.png}
+\caption{Case and network page of the built-in case.}\label{fig:case}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.5\textwidth,height=0.72\textheight,keepaspectratio]{03_case_map.png}
+\caption{Network map of SFO P1U. Each colour is one feeder.}\label{fig:casemap}
+\end{figure}
+
+\subsection{Restoration Through Ties}
+The form (Figure~\ref{fig:rs-form}) holds the outage, the start time, the window, the modes, the fleet and, under \ui{Network and control settings}, the dispatch rule, the screening, the envelope, the load multiplier, the voltage limits and the critical-load share. Section~\ref{sec:m-rest} defines each of them. The field \ui{Unit dispatch with coordinated support} is \ui{Best of three rules} by default. \ui{Full support only} reproduces the reference cases. The result names the rule used and the load each rule restored. \ui{Run} starts the job. The status bar shows its progress (Figure~\ref{fig:progress}).
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{05_restoration_form.png}
+\caption{Restoration page before a run, set for Example~1.}\label{fig:rs-form}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{06_progress.png}
+\caption{A running job. The status bar gives the stage, the elapsed time and a \ui{Cancel} button.}\label{fig:progress}
+\end{figure}
+The result (Figure~\ref{fig:rs-res}) opens with cards for the restored load, the customers restored, the critical load, the share of added customers without a unit and the area demand. The table compares the modes in 18 quantities (Section~\ref{sec:m-rest-out}). The chart gives the area demand, the restored load of each mode and the unit discharge over the window. The tabs below give, for each mode, the tie table, the growth log with what stopped each tie, and the map of restored and dead buses (Figure~\ref{fig:rs-tab}).
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{07_restoration_result.png}
+\caption{Result of Example~1: substation hs1 lost at 13:00 on 20 December 2017.}\label{fig:rs-res}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{09_restoration_x2_tab.png}
+\caption{Mode tab of Example~1 with coordinated support: ties, growth log and map. Green: restored through ties. Red: still dead. Blue: receiving feeders.}\label{fig:rs-tab}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.54\textwidth]{10_mx_result.png}\hfill
+\includegraphics[width=0.44\textwidth]{10b_mx_map.png}
+\caption{Result of Example~2: substations hs0 and hs1 lost, transformer-phase envelope. Left: summary. Right: map with coordinated support. The hs0 area at the top stays grey: it has no tie and waits for repair.}\label{fig:mx}
+\end{figure}
+
+\subsection{Bottleneck Relief}
+The form (Figure~\ref{fig:rl-form}) holds the element, its rating, the feeder whose homes host units, the fleet share, the day, the margin and the schedules. \ui{Load element list} reads every line and transformer of the model with its rating. Typing in \ui{Element} then offers the names, and choosing one fills its rating. The result (Figure~\ref{fig:rl-res}) gives cards for the highest loading of each schedule, a table of ten quantities, the element loading over the day and the net unit power.
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{11_relief_form.png}
+\caption{Bottleneck relief page with the preset of feeder 813.}\label{fig:rl-form}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{12_relief_result.png}
+\caption{Result of Example~3.}\label{fig:rl-res}
+\end{figure}
+
+\subsection{Home Backup}
+The form (Figure~\ref{fig:rd-form}) holds the outage start and duration, the homes with a unit, the feeders in the outage, the state of charge, the discharge floor, the shares of load kept, the battery sizes for comparison, the report hours and the event restoration curve (an editable table). The result (Figure~\ref{fig:rd-res}) gives the share of homes powered at the report hours and for the whole outage, the percentiles of the hours powered and the share of outage hours avoided. The left chart gives the share of homes still powered against time for every case.
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{13_ride_form.png}
+\caption{Home backup page set for Example~4, with the event restoration curve open.}\label{fig:rd-form}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{14_ride_result.png}
+\caption{Result of Example~4.}\label{fig:rd-res}
+\end{figure}
+
+\subsection{Revenue and Payback}
+The left form holds the general inputs. The table holds one editable row per scenario. The result table and the chart of payback against the RA price update on \ui{Calculate}. \ui{Save result} stores them under Saved results (Figure~\ref{fig:fin}).
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{15_finance.png}
+\caption{Revenue and payback page at the 2026 RA benchmark.}\label{fig:fin}
+\end{figure}
+
+\subsection{About}
+The page gives the version, the author and contacts, the engines, the data folder and the AI-assisted development notice (Figure~\ref{fig:about}).
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{20_about.png}
+\caption{About page.}\label{fig:about}
+\end{figure}
+\clearpage

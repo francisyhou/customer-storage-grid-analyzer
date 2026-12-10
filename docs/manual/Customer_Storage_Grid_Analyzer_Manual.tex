@@ -1,0 +1,102 @@
+% Customer Storage Grid Analyzer User Manual. Build: xelatex Customer_Storage_Grid_Analyzer_Manual.tex (three times). Numbers: python gen_numbers.py <runs folder> writes numbers.tex.
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{mathptmx}
+\usepackage[no-math]{fontspec}
+\setmainfont{TeX Gyre Termes}
+\setsansfont{TeX Gyre Heros}
+\setmonofont[Scale=0.88]{DejaVu Sans Mono}
+\newfontfamily\heros{TeX Gyre Heros}
+\usepackage[a4paper,margin=2.3cm,headheight=14pt]{geometry}
+\usepackage{graphicx,xcolor,tikz,booktabs,tabularx,longtable,array,enumitem,fancyhdr,titlesec,caption,float,listings}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Customer Storage Grid Analyzer User Manual, Version 1.1.2},pdfauthor={Francis Yunhe Hou},pdfsubject={Customer Storage Grid Analyzer: restoration, relief and home backup with customer storage in distribution grids},pdfkeywords={home storage, distribution grid, restoration, OpenDSS, resource adequacy}}
+\usepackage{url}
+\usepackage{needspace}
+\definecolor{gripblue}{HTML}{194178}
+\definecolor{gripblue2}{HTML}{244B81}
+\definecolor{griporange}{HTML}{C87800}
+\definecolor{griplink}{HTML}{0B2E8A}
+\definecolor{gripgray}{HTML}{808080}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{3em}
+\sloppy
+\renewcommand{\arraystretch}{1.15}
+\captionsetup{font=small,labelfont=bf}
+\titleformat{\section}{\Large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries}{\thesubsubsection}{1em}{}
+\newcommand{\TM}{\textsuperscript{TM}}
+\newcommand{\DPA}{Customer Storage Grid Analyzer\TM}
+\newcommand{\ui}[1]{\textsf{#1}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily Customer Storage Grid Analyzer\TM\ v1.1.2 User Manual}
+\fancyhead[R]{\small\sffamily\thepage}
+\fancyfoot[C]{\small\sffamily Copyright \textcopyright\ 2026 Francis Yunhe Hou}
+\renewcommand{\headrulewidth}{0.4pt}
+\lstset{basicstyle=\ttfamily\small,columns=fullflexible,keepspaces=true,frame=single,framerule=0.4pt,
+        xleftmargin=2pt,xrightmargin=2pt,aboveskip=6pt,belowskip=6pt,breaklines=true,showstringspaces=false}
+\input{numbers.tex}
+\graphicspath{{../images/}{../}}
+
+\begin{document}
+%==================================================================================================== cover
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+\node at ([yshift=-2.2cm]current page.north) {\includegraphics[height=2.6cm]{dpa_logo.png}};
+\fill[gripblue] ([yshift=-3.5cm]current page.north west) rectangle ([yshift=-14.4cm]current page.north east);
+\begin{scope}
+\clip ([yshift=-3.5cm]current page.north west) rectangle ([yshift=-14.4cm]current page.north east);
+\fill[gripblue2] ([xshift=-2.75cm,yshift=-5.45cm]current page.north east) circle (6.1cm);
+\fill[gripblue2] ([xshift=2.5cm,yshift=-12.6cm]current page.north west) circle (4.5cm);
+\end{scope}
+\fill[griporange] ([yshift=-14.4cm]current page.north west) rectangle ([yshift=-14.75cm]current page.north east);
+\node[anchor=base west,text=white,inner sep=0pt] at ([xshift=2.65cm,yshift=-8.1cm]current page.north west)
+  {\heros\bfseries\fontsize{40}{42}\selectfont Customer Storage};
+\node[anchor=base west,text=white,inner sep=0pt] at ([xshift=2.65cm,yshift=-9.6cm]current page.north west)
+  {\heros\bfseries\fontsize{40}{42}\selectfont Grid Analyzer\textsuperscript{\fontsize{13}{14}\selectfont TM}};
+\node[anchor=base west,text=white,inner sep=0pt] at ([xshift=2.65cm,yshift=-11.0cm]current page.north west)
+  {\heros\fontsize{17}{20}\selectfont Restoration, Relief and Backup with Customer Storage};
+\node[anchor=base west,text=white,inner sep=0pt] at ([xshift=2.65cm,yshift=-11.8cm]current page.north west)
+  {\heros\fontsize{17}{20}\selectfont in Distribution Grids};
+\node[anchor=base west,text=gripblue,inner sep=0pt] at ([xshift=3.2cm,yshift=-16.9cm]current page.north west)
+  {\heros\bfseries\fontsize{30}{32}\selectfont User Manual};
+\node[anchor=base west,inner sep=0pt] at ([xshift=3.2cm,yshift=-18.3cm]current page.north west)
+  {\heros\fontsize{14}{16}\selectfont Version 1.1.2\quad|\quad December 2026};
+\node[anchor=base,inner sep=0pt] at ([xshift=0cm,yshift=-21.3cm]current page.north)
+  {\heros\bfseries\fontsize{14}{16}\selectfont Dr.\ Francis Yunhe Hou};
+\node[anchor=base,inner sep=0pt,text=griplink] at ([xshift=0cm,yshift=-22.05cm]current page.north)
+  {\ttfamily\fontsize{9.5}{11}\selectfont fyhou@vt.edu \quad yunhe.hou@gmail.com};
+\node[anchor=base,inner sep=0pt,text=griplink] at ([xshift=0cm,yshift=-22.6cm]current page.north)
+  {\ttfamily\fontsize{9.5}{11}\selectfont https://ece.vt.edu/people/profile/francis-hou.html};
+\node[anchor=base,inner sep=0pt,text=griplink] at ([xshift=0cm,yshift=-23.15cm]current page.north)
+  {\ttfamily\fontsize{9.5}{11}\selectfont https://francisyhou.github.io};
+\node[anchor=base,inner sep=0pt,text=griplink] at ([xshift=0cm,yshift=-23.7cm]current page.north)
+  {\ttfamily\fontsize{9.5}{11}\selectfont https://github.com/francisyhou/customer-storage-grid-analyzer};
+\draw[gripgray!60,line width=0.5pt] ([xshift=-2.0cm,yshift=-25.8cm]current page.north) -- ([xshift=2.0cm,yshift=-25.8cm]current page.north);
+\node[anchor=base,inner sep=0pt,text=gripgray] at ([yshift=-26.5cm]current page.north)
+  {\heros\fontsize{10.5}{12}\selectfont Free for noncommercial use (PolyForm Strict 1.0.0)};
+\node[anchor=base,inner sep=0pt,text=gripgray] at ([yshift=-27.1cm]current page.north)
+  {\heros\fontsize{10.5}{12}\selectfont Built-in data: NREL SMART-DS v1.0, SFO P1U, 2017};
+\end{tikzpicture}
+\end{titlepage}
+
+\tableofcontents
+\clearpage
+
+\input{ch0-preface}
+\input{ch2-overview}
+\input{ch3-license}
+\input{ch4-install}
+\input{ch5-example}
+\input{ch6-gui}
+\input{ch7-methods}
+\input{ch8-import}
+\input{ch9-results}
+\input{ch10-verify}
+\input{ch11-faq}
+\input{appendix}
+\end{document}
