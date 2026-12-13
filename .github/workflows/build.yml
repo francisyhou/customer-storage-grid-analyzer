@@ -60,7 +60,7 @@ jobs:
         with:
           name: CustomerStorageGridAnalyzer-${{ matrix.label }}
           path: out/*
-          retention-days: 30
+          retention-days: 1
 
   release:
     # every successful build of main publishes (or updates) the release named after dpa/paths.py VERSION
